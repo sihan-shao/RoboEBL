@@ -10,7 +10,7 @@ Developed for the 2026 ML for Microscopy Hackathon, Challenge 3.21 (TwinLitho).
 | [`RoboEBL_animation.mp4`](RoboEBL_animation.mp4) | The method in a narrated animation (2 min 28 s) |
 | [`demo.ipynb`](demo.ipynb) | A whole writing session under an unknown process, step by step (about 20 seconds on a CPU) |
 
-**Contents:** [How it works](#how-it-works) · [Quick start](#quick-start) · [Results](#results) · [Challenge deliverables](#challenge-deliverables) · [Failure cases and limits](#failure-cases-and-limits) · [Reproduce](#reproduce) · [Repository layout](#repository-layout)
+**Contents:** [How it works](#how-it-works) · [Quick start](#quick-start) · [Results](#results) · [Challenge deliverables](#challenge-deliverables) · [Failure cases and limits](#failure-cases-and-limits) · [Reproduce](#reproduce) · [Repository layout](#repository-layout) · [License](#license)
 
 ## How it works
 
@@ -235,3 +235,7 @@ Running `src/pattern_design.py` or `src/train.py` replaces the frozen files, so 
 | `src/stats.py`, `src/timing.py`, `src/pricing.py` | Paired cluster bootstrap; the timing protocol; the planning time of the adaptive route for a given routing, from measured times |
 
 </details>
+
+## License
+
+[MIT](LICENSE). The official TwinLitho code in `TwinLitho/` is a separate project by Dr. Kenan Elibol, also under the MIT license ([`TwinLitho/LICENSE`](https://github.com/KenanElibol/TwinLitho/blob/main/LICENSE)).

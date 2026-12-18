@@ -7,7 +7,7 @@ Developed for the 2026 ML for Microscopy Hackathon, Challenge 3.21 (TwinLitho).
 | Start here | |
 |---|---|
 | [`RoboEBL-summary.pdf`](RoboEBL-summary.pdf) | The two-page project summary |
-| [`RoboEBL_animation.mp4`](RoboEBL_animation.mp4) | The method in a narrated animation (2 min 28 s) |
+| [Video on YouTube](https://www.youtube.com/watch?v=qZwaHKVKC1w) | The method in a narrated animation (2 min 28 s); the same file is [`RoboEBL_animation.mp4`](RoboEBL_animation.mp4) |
 | [`demo.ipynb`](demo.ipynb) | A whole writing session under an unknown process, step by step (about 20 seconds on a CPU) |
 
 **Contents:** [How it works](#how-it-works) · [Quick start](#quick-start) · [Results](#results) · [Challenge deliverables](#challenge-deliverables) · [Failure cases and limits](#failure-cases-and-limits) · [Reproduce](#reproduce) · [Repository layout](#repository-layout) · [License](#license)

@@ -1,0 +1,1 @@
+{"condition": "cpu, one thread, one layout", "affinity": [5], "load_average_after": ["8.58", "8.73", "8.14"], "gpu": null, "threads": 1, "environment": {"OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "CUDA_VISIBLE_DEVICES": "0"}}

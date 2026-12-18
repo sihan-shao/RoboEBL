@@ -1,0 +1,1 @@
+{"condition": "gpu, batches of 256", "host": "tg095", "cpu": "AMD EPYC 7662 64-Core Processor", "pinned_to": [88], "gpu": "NVIDIA A100-SXM4-40GB", "load_average_after": ["5.13", "5.88", "6.64"]}

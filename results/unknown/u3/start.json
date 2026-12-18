@@ -1,0 +1,106 @@
+{
+ "designed": {
+  "first": {
+   "prints": 1024,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 30.0,
+   "trusted": 1.0,
+   "largest_gap": 0.0,
+   "wrong_prints": []
+  },
+  "grid": {
+   "prints": 1024,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 9.802734375,
+   "trusted": 1.0,
+   "largest_gap": 0.010293557172587953,
+   "wrong_prints": []
+  },
+  "0": {
+   "prints": 1024,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 2.9296875,
+   "trusted": 1.0,
+   "largest_gap": 0.010158289715832325,
+   "wrong_prints": []
+  },
+  "1": {
+   "prints": 1024,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 2.9091796875,
+   "trusted": 1.0,
+   "largest_gap": 0.010764888495998548,
+   "wrong_prints": []
+  },
+  "2": {
+   "prints": 1024,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 2.9306640625,
+   "trusted": 1.0,
+   "largest_gap": 0.010339556209714829,
+   "wrong_prints": []
+  }
+ },
+ "wider": {
+  "first": {
+   "prints": 512,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 30.0,
+   "trusted": 1.0,
+   "largest_gap": 0.0,
+   "wrong_prints": []
+  },
+  "grid": {
+   "prints": 512,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 11.16015625,
+   "trusted": 1.0,
+   "largest_gap": 0.012620561137794084,
+   "wrong_prints": []
+  },
+  "0": {
+   "prints": 512,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 3.4296875,
+   "trusted": 1.0,
+   "largest_gap": 0.011713356841994482,
+   "wrong_prints": []
+  },
+  "1": {
+   "prints": 512,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 3.478515625,
+   "trusted": 1.0,
+   "largest_gap": 0.0105021058864736,
+   "wrong_prints": []
+  },
+  "2": {
+   "prints": 512,
+   "wrong": 0,
+   "out_of_range": 0,
+   "not_converged": 0,
+   "steps": 3.51953125,
+   "trusted": 1.0,
+   "largest_gap": 0.010855764186715078,
+   "wrong_prints": []
+  }
+ }
+}

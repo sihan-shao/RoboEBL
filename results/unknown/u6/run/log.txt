@@ -1,0 +1,3 @@
+2026-12-17 14:53:55 on athena (NVIDIA GeForce RTX 5060); the registered run
+sessions: calibration steps from the grid 10.0, from the network [3.1, 3.1, 3.1]; proposals trusted [1.0, 1.0, 1.0]; share of fits within 0.5 of the first phase's fit: from the grid 1.000, from the network [1.0, 1.0, 1.0]
+sessions jump: drift error in pixels: no mark 0.519, first phase nan, each mark alone [0.19156632621049957, 0.1917401458082715, 0.1914422264764031], together [0.10121928121049768, 0.1013159544560243, 0.1010159098912847]

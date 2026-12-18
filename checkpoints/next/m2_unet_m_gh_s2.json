@@ -1,0 +1,66 @@
+{
+  "reference": {
+    "iou": 0.9714927673339844,
+    "expected": 0.9113657083241135,
+    "time_us": 304.15671875,
+    "points": 788.453125
+  },
+  "history": [
+    {
+      "round": 0,
+      "loss": 0.1060352772474289,
+      "margin": 0.0006620304350937172,
+      "seconds": 1061.7462936519878,
+      "fixed_iou": 0.9618206024169922,
+      "fixed_expected": 0.9044230327740113,
+      "fixed_time_us": 311.3228125,
+      "fixed_points": 845.07421875,
+      "resolve_iou": 0.970513105392456,
+      "resolve_expected": 0.9100277387592072,
+      "resolve_time_us": 311.72835937499997,
+      "resolve_points": 862.3125
+    },
+    {
+      "round": 1,
+      "loss": 0.10344922542572021,
+      "margin": 0.0007006507638837017,
+      "seconds": 1522.7821510849753,
+      "fixed_iou": 0.959908127784729,
+      "fixed_expected": 0.904271308006573,
+      "fixed_time_us": 310.538125,
+      "fixed_points": 837.3046875,
+      "resolve_iou": 0.9707090258598328,
+      "resolve_expected": 0.9100663590879972,
+      "resolve_time_us": 310.6041796875,
+      "resolve_points": 851.17578125
+    },
+    {
+      "round": 2,
+      "loss": 0.10496632009744644,
+      "margin": 0.000763351985791581,
+      "seconds": 2147.2290274519473,
+      "fixed_iou": 0.9603995084762573,
+      "fixed_expected": 0.9046001036876715,
+      "fixed_time_us": 310.1746875,
+      "fixed_points": 833.16796875,
+      "resolve_iou": 0.970288872718811,
+      "resolve_expected": 0.910129060309905,
+      "resolve_time_us": 310.051015625,
+      "resolve_points": 845.83984375
+    },
+    {
+      "round": 3,
+      "loss": 0.09405249357223511,
+      "margin": 0.000753057380773579,
+      "seconds": 2896.675471280003,
+      "fixed_iou": 0.9598931074142456,
+      "fixed_expected": 0.9043862684348192,
+      "fixed_time_us": 310.1739453125,
+      "fixed_points": 832.0078125,
+      "resolve_iou": 0.9702979326248169,
+      "resolve_expected": 0.910118765704887,
+      "resolve_time_us": 309.87249999999995,
+      "resolve_points": 843.80859375
+    }
+  ]
+}

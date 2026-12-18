@@ -1,0 +1,1 @@
+{"condition": "gpu, one layout", "affinity": [10], "load_average_after": ["8.39", "8.53", "7.40"], "gpu": "NVIDIA GeForce RTX 5060", "threads": 1, "environment": {"OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "CUDA_VISIBLE_DEVICES": "1"}}

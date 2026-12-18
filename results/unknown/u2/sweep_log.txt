@@ -1,0 +1,32 @@
+marks: solved; each mark on its own: jump 0.188, walk 0.193, independent 0.185
+marks: template; each mark on its own: jump 0.186, walk 0.194, independent 0.186
+
+marks: solved. The twelve settings with the smallest mean drift error (pixels):
+  forget (1.0, 0.8, 0.6)  restart (0.02, 1.0)                 :  jump 0.098  walk 0.138  independent 0.183   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8, 0.6)  restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.099  walk 0.139  independent 0.182   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8, 0.6)  restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.097  walk 0.139  independent 0.184   mean 0.140  worst against single -0.002
+  forget (1.0, 0.8, 0.6)  restart (0.02, 0.2, 1.0)            :  jump 0.099  walk 0.139  independent 0.183   mean 0.140  worst against single -0.002
+  forget (1.0, 0.8)       restart (0.02, 1.0)                 :  jump 0.094  walk 0.145  independent 0.182   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8)       restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.093  walk 0.145  independent 0.184   mean 0.141  worst against single -0.002
+  forget (1.0, 0.8)       restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.095  walk 0.144  independent 0.183   mean 0.141  worst against single -0.002
+  forget (1.0, 0.8)       restart (0.02, 0.2, 1.0)            :  jump 0.095  walk 0.144  independent 0.183   mean 0.141  worst against single -0.002
+  forget (1.0,)           restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.091  walk 0.151  independent 0.183   mean 0.142  worst against single -0.003
+  forget (1.0,)           restart (0.02, 0.2, 1.0)            :  jump 0.094  walk 0.150  independent 0.182   mean 0.142  worst against single -0.003
+  forget (1.0,)           restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.093  walk 0.150  independent 0.183   mean 0.142  worst against single -0.002
+  forget (1.0,)           restart (0.02, 1.0)                 :  jump 0.092  walk 0.154  independent 0.181   mean 0.143  worst against single -0.004
+
+marks: template. The twelve settings with the smallest mean drift error (pixels):
+  forget (1.0, 0.8, 0.6)  restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.095  walk 0.141  independent 0.184   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8, 0.6)  restart (0.02, 1.0)                 :  jump 0.096  walk 0.140  independent 0.183   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8, 0.6)  restart (0.02, 0.2, 1.0)            :  jump 0.097  walk 0.141  independent 0.183   mean 0.140  worst against single -0.003
+  forget (1.0, 0.8)       restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.091  walk 0.147  independent 0.184   mean 0.141  worst against single -0.003
+  forget (1.0, 0.8, 0.6)  restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.097  walk 0.141  independent 0.184   mean 0.141  worst against single -0.003
+  forget (1.0, 0.8)       restart (0.02, 1.0)                 :  jump 0.093  walk 0.147  independent 0.183   mean 0.141  worst against single -0.003
+  forget (1.0, 0.8)       restart (0.02, 0.2, 1.0)            :  jump 0.094  walk 0.146  independent 0.183   mean 0.141  worst against single -0.003
+  forget (1.0, 0.8)       restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.094  walk 0.147  independent 0.184   mean 0.141  worst against single -0.003
+  forget (1.0,)           restart (0.0, 0.05, 0.2, 1.0)       :  jump 0.089  walk 0.153  independent 0.183   mean 0.142  worst against single -0.003
+  forget (1.0,)           restart (0.02, 0.2, 1.0)            :  jump 0.093  walk 0.152  independent 0.183   mean 0.143  worst against single -0.003
+  forget (1.0,)           restart (0.01, 0.05, 0.2, 0.5, 1.0) :  jump 0.093  walk 0.152  independent 0.184   mean 0.143  worst against single -0.003
+  forget (1.0,)           restart (0.02, 1.0)                 :  jump 0.092  walk 0.155  independent 0.183   mean 0.143  worst against single -0.003
+
+chosen: {"forget": [1.0, 0.8, 0.6], "restart": [0.0, 0.05, 0.2, 1.0]}

@@ -1,0 +1,13 @@
+family,seed,method,mean_dose,IoU,Dice,edge_nm
+lines,100,RoboEBL after one calibration print,0.6311870009031981,1.0,1.0,0.0
+lines,101,RoboEBL after one calibration print,0.7606946396107286,1.0,1.0,0.0
+lines,102,RoboEBL after one calibration print,0.8786393863105902,1.0,1.0,0.0
+lines,103,RoboEBL after one calibration print,0.3524523734657404,1.0,1.0,0.0
+dots,100,RoboEBL after one calibration print,0.3967798657544614,1.0,1.0,0.0
+dots,101,RoboEBL after one calibration print,0.4385555164883464,0.9837587006960556,0.991812865497076,0.007501959467024969
+dots,102,RoboEBL after one calibration print,0.624189573708026,1.0,1.0,0.0
+dots,103,RoboEBL after one calibration print,0.1388411639588125,1.0,1.0,0.0
+rings,100,RoboEBL after one calibration print,0.8012472118587353,0.8779235596120936,0.9349939246658566,0.1345220235295209
+rings,101,RoboEBL after one calibration print,0.8784650018219072,0.9941952506596307,0.9970891770309606,0.006089401222479378
+rings,102,RoboEBL after one calibration print,0.9557300607022199,0.9552,0.9770867430441899,0.04354460172143414
+rings,103,RoboEBL after one calibration print,0.49740522005691795,0.9918588873812755,0.9959128065395095,0.006515979581645674

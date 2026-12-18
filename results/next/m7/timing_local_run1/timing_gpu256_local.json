@@ -1,0 +1,1 @@
+{"condition": "gpu, batches of 256", "host": "athena", "cpu": "AMD EPYC 9174F 16-Core Processor", "pinned_to": [10], "limit": 0, "threads": 1, "continue_per_timing_set": [129, 101, 210, 222], "layouts_per_set": 256, "gpu": "NVIDIA GeForce RTX 5060", "load_average_after": ["5.22", "5.46", "5.85"]}

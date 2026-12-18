@@ -1,0 +1,97 @@
+2026-12-17 15:05:13 on athena (NVIDIA GeForce RTX 5060); the registered run
+sessions: calibration steps from the grid 10.0, from the network [3.1, 3.1, 3.1]; proposals trusted [1.0, 1.0, 1.0]; share of fits within 0.5 of the first phase's fit: from the grid 1.000, from the network [1.0, 1.0, 1.0]
+sessions jump: drift error in pixels: no mark 0.519, first phase nan, each mark alone [0.19156632621049957, 0.1917401458082715, 0.1914422264764031], together [0.10121928121049768, 0.1013159544560243, 0.1010159098912847]
+sessions jump: first-phase workflow: grid calibration, a mark solved and read per layout, full method                    IoU 0.8440  mark counted 0.8281  writing 301 us
+sessions jump: workflow without networks: grid calibration, marks read together, physics at the route's time             IoU 0.8486  mark counted 0.8324  writing 324 us
+sessions jump: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8600  mark counted 0.8435  writing 310 us
+sessions jump: new calibration and alignment, physics at the route's time | seed 0                                       IoU 0.8562  mark counted 0.8398  writing 325 us
+sessions jump: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8491  mark counted 0.8330  writing 310 us
+sessions jump: new workflow, but the grid's calibration | seed 0                                                         IoU 0.8523  mark counted 0.8361  writing 308 us
+sessions jump: new calibration, no mark, fast route | seed 0                                                             IoU 0.7723  mark counted 0.7722  writing 310 us
+sessions jump: new calibration and alignment, full method | seed 0                                                       IoU 0.8625  mark counted 0.8459  writing 302 us
+sessions jump: new workflow: network calibration, marks of a session read together, fast route | seed 1                  IoU 0.8599  mark counted 0.8434  writing 310 us
+sessions jump: new calibration and alignment, physics at the route's time | seed 1                                       IoU 0.8562  mark counted 0.8398  writing 325 us
+sessions jump: new workflow, but each mark read on its own | seed 1                                                      IoU 0.8490  mark counted 0.8329  writing 310 us
+sessions jump: new workflow, but the grid's calibration | seed 1                                                         IoU 0.8522  mark counted 0.8359  writing 308 us
+sessions jump: new calibration, no mark, fast route | seed 1                                                             IoU 0.7723  mark counted 0.7722  writing 310 us
+sessions jump: new calibration and alignment, full method | seed 1                                                       IoU 0.8625  mark counted 0.8459  writing 302 us
+sessions jump: new workflow: network calibration, marks of a session read together, fast route | seed 2                  IoU 0.8603  mark counted 0.8438  writing 310 us
+sessions jump: new calibration and alignment, physics at the route's time | seed 2                                       IoU 0.8562  mark counted 0.8398  writing 325 us
+sessions jump: new workflow, but each mark read on its own | seed 2                                                      IoU 0.8495  mark counted 0.8334  writing 310 us
+sessions jump: new workflow, but the grid's calibration | seed 2                                                         IoU 0.8527  mark counted 0.8365  writing 308 us
+sessions jump: new calibration, no mark, fast route | seed 2                                                             IoU 0.7724  mark counted 0.7723  writing 310 us
+sessions jump: new calibration and alignment, full method | seed 2                                                       IoU 0.8625  mark counted 0.8459  writing 302 us
+sessions walk: drift error in pixels: no mark 0.652, first phase nan, each mark alone [0.200935659495796, 0.20079790274749515, 0.2010889571495528], together [0.1502278662663675, 0.14992737940615725, 0.1503153357533749]
+sessions walk: first-phase workflow: grid calibration, a mark solved and read per layout, full method                    IoU 0.8425  mark counted 0.8266  writing 301 us
+sessions walk: workflow without networks: grid calibration, marks read together, physics at the route's time             IoU 0.8437  mark counted 0.8277  writing 324 us
+sessions walk: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8550  mark counted 0.8388  writing 310 us
+sessions walk: new calibration and alignment, physics at the route's time | seed 0                                       IoU 0.8512  mark counted 0.8350  writing 325 us
+sessions walk: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8478  mark counted 0.8319  writing 310 us
+sessions walk: new workflow, but the grid's calibration | seed 0                                                         IoU 0.8475  mark counted 0.8314  writing 308 us
+sessions walk: new calibration, no mark, fast route | seed 0                                                             IoU 0.7471  mark counted 0.7470  writing 310 us
+sessions walk: new calibration and alignment, full method | seed 0                                                       IoU 0.8571  mark counted 0.8408  writing 302 us
+sessions walk: new workflow: network calibration, marks of a session read together, fast route | seed 1                  IoU 0.8549  mark counted 0.8387  writing 310 us
+sessions walk: new calibration and alignment, physics at the route's time | seed 1                                       IoU 0.8511  mark counted 0.8350  writing 325 us
+sessions walk: new workflow, but each mark read on its own | seed 1                                                      IoU 0.8480  mark counted 0.8321  writing 310 us
+sessions walk: new workflow, but the grid's calibration | seed 1                                                         IoU 0.8474  mark counted 0.8314  writing 308 us
+sessions walk: new calibration, no mark, fast route | seed 1                                                             IoU 0.7471  mark counted 0.7470  writing 310 us
+sessions walk: new workflow: network calibration, marks of a session read together, fast route | seed 2                  IoU 0.8550  mark counted 0.8388  writing 310 us
+sessions walk: new calibration and alignment, physics at the route's time | seed 2                                       IoU 0.8511  mark counted 0.8350  writing 325 us
+sessions walk: new workflow, but each mark read on its own | seed 2                                                      IoU 0.8482  mark counted 0.8322  writing 310 us
+sessions walk: new workflow, but the grid's calibration | seed 2                                                         IoU 0.8475  mark counted 0.8315  writing 308 us
+sessions walk: new calibration, no mark, fast route | seed 2                                                             IoU 0.7473  mark counted 0.7471  writing 310 us
+sessions independent: drift error in pixels: no mark 0.505, first phase nan, each mark alone [0.18366462102553957, 0.1834802412706209, 0.1834939096632095], together [0.18811109254096758, 0.1877067678231704, 0.1879278230447326]
+sessions independent: first-phase workflow: grid calibration, a mark solved and read per layout, full method                    IoU 0.8435  mark counted 0.8277  writing 301 us
+sessions independent: workflow without networks: grid calibration, marks read together, physics at the route's time             IoU 0.8387  mark counted 0.8230  writing 324 us
+sessions independent: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8496  mark counted 0.8336  writing 310 us
+sessions independent: new calibration and alignment, physics at the route's time | seed 0                                       IoU 0.8461  mark counted 0.8302  writing 325 us
+sessions independent: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8501  mark counted 0.8341  writing 310 us
+sessions independent: new workflow, but the grid's calibration | seed 0                                                         IoU 0.8421  mark counted 0.8263  writing 308 us
+sessions independent: new calibration, no mark, fast route | seed 0                                                             IoU 0.7790  mark counted 0.7789  writing 310 us
+sessions independent: new calibration and alignment, full method | seed 0                                                       IoU 0.8519  mark counted 0.8358  writing 302 us
+sessions independent: new workflow: network calibration, marks of a session read together, fast route | seed 1                  IoU 0.8496  mark counted 0.8336  writing 310 us
+sessions independent: new calibration and alignment, physics at the route's time | seed 1                                       IoU 0.8461  mark counted 0.8302  writing 325 us
+sessions independent: new workflow, but each mark read on its own | seed 1                                                      IoU 0.8501  mark counted 0.8341  writing 310 us
+sessions independent: new workflow, but the grid's calibration | seed 1                                                         IoU 0.8421  mark counted 0.8263  writing 308 us
+sessions independent: new calibration, no mark, fast route | seed 1                                                             IoU 0.7790  mark counted 0.7788  writing 310 us
+sessions independent: new workflow: network calibration, marks of a session read together, fast route | seed 2                  IoU 0.8499  mark counted 0.8339  writing 310 us
+sessions independent: new calibration and alignment, physics at the route's time | seed 2                                       IoU 0.8461  mark counted 0.8301  writing 325 us
+sessions independent: new workflow, but each mark read on its own | seed 2                                                      IoU 0.8504  mark counted 0.8344  writing 310 us
+sessions independent: new workflow, but the grid's calibration | seed 2                                                         IoU 0.8424  mark counted 0.8266  writing 308 us
+sessions independent: new calibration, no mark, fast route | seed 2                                                             IoU 0.7793  mark counted 0.7791  writing 310 us
+sessions late: drift error in pixels: no mark 0.253, first phase nan, each mark alone [0.12344212790656287, 0.12358938672259305, 0.12315097656184122], together [0.09131806231387343, 0.09152315243340595, 0.09105447206070694]
+sessions late: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8604  mark counted 0.8440  writing 310 us
+sessions late: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8559  mark counted 0.8395  writing 310 us
+sessions ramp: drift error in pixels: no mark 0.273, first phase nan, each mark alone [0.15722632679118012, 0.15708231764201058, 0.15725791571916967], together [0.1058105652929296, 0.10567855133293533, 0.10584486512866897]
+sessions ramp: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8594  mark counted 0.8429  writing 310 us
+sessions ramp: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8527  mark counted 0.8365  writing 310 us
+wide: calibration steps from the grid 11.0, from the network [3.5, 3.4, 3.4]; proposals trusted [1.0, 1.0, 1.0]; share of fits within 0.5 of the first phase's fit: from the grid 1.000, from the network [1.0, 1.0, 1.0]
+wide jump: drift error in pixels: no mark 0.693, first phase 0.211, each mark alone [0.2017187259111614, 0.20164180247427677, 0.20165550852533215], together [0.10378215315159489, 0.10403984812872569, 0.10389032511294376]
+wide jump: first-phase workflow: grid calibration, a mark solved and read per layout, full method                    IoU 0.8379  mark counted 0.8230  writing 312 us
+wide jump: workflow without networks: grid calibration, marks read together, physics at the route's time             IoU 0.8444  mark counted 0.8291  writing 338 us
+wide jump: new workflow: network calibration, marks of a session read together, fast route | seed 0                  IoU 0.8471  mark counted 0.8317  writing 321 us
+wide jump: new calibration and alignment, physics at the route's time | seed 0                                       IoU 0.8444  mark counted 0.8292  writing 338 us
+wide jump: new workflow, but each mark read on its own | seed 0                                                      IoU 0.8370  mark counted 0.8220  writing 321 us
+wide jump: new workflow, but the grid's calibration | seed 0                                                         IoU 0.8470  mark counted 0.8316  writing 321 us
+wide jump: new calibration, no mark, fast route | seed 0                                                             IoU 0.7379  mark counted 0.7377  writing 321 us
+wide jump: new calibration and alignment, full method | seed 0                                                       IoU 0.8497  mark counted 0.8342  writing 313 us
+wide jump: new workflow: network calibration, marks of a session read together, fast route | seed 1                  IoU 0.8465  mark counted 0.8312  writing 321 us
+wide jump: new calibration and alignment, physics at the route's time | seed 1                                       IoU 0.8444  mark counted 0.8291  writing 338 us
+wide jump: new workflow, but each mark read on its own | seed 1                                                      IoU 0.8368  mark counted 0.8218  writing 321 us
+wide jump: new workflow, but the grid's calibration | seed 1                                                         IoU 0.8465  mark counted 0.8312  writing 321 us
+wide jump: new calibration, no mark, fast route | seed 1                                                             IoU 0.7378  mark counted 0.7376  writing 321 us
+wide jump: new workflow: network calibration, marks of a session read together, fast route | seed 2                  IoU 0.8467  mark counted 0.8314  writing 321 us
+wide jump: new calibration and alignment, physics at the route's time | seed 2                                       IoU 0.8443  mark counted 0.8291  writing 338 us
+wide jump: new workflow, but each mark read on its own | seed 2                                                      IoU 0.8368  mark counted 0.8218  writing 321 us
+wide jump: new workflow, but the grid's calibration | seed 2                                                         IoU 0.8467  mark counted 0.8314  writing 321 us
+wide jump: new calibration, no mark, fast route | seed 2                                                             IoU 0.7381  mark counted 0.7379  writing 321 us
+far: calibration steps from the grid 14.7, from the network [5.0, 5.2, 5.1]; proposals trusted [0.984375, 0.984375, 0.984375]; share of fits within 0.5 of the first phase's fit: from the grid 1.000, from the network [1.0, 1.0, 1.0]
+T1 (jump): PASSES  bar +0.0000, lowest lower end +0.0094; +0.0108 [+0.0095, +0.0123]; +0.0109 [+0.0095, +0.0123]; +0.0108 [+0.0094, +0.0122]  [reading the marks of a session together beats reading each alone]
+T2 (jump): PASSES  bar -0.0050, lowest lower end -0.0031; -0.0025 [-0.0030, -0.0021]; -0.0026 [-0.0031, -0.0022]; -0.0022 [-0.0027, -0.0017]  [the fast route is not inferior to the full method, same calibration and alignment]
+T3 (jump): PASSES  bar -0.0050, lowest lower end +0.0071; +0.0159 [+0.0072, +0.0321]; +0.0158 [+0.0071, +0.0320]; +0.0163 [+0.0075, +0.0324]  [the new workflow is not inferior to the first phase's]
+T4 (walk): PASSES  bar +0.0000, lowest lower end +0.0059; +0.0072 [+0.0062, +0.0082]; +0.0069 [+0.0059, +0.0079]; +0.0069 [+0.0059, +0.0078]  [if the sample keeps walking, reading together still helps]
+T5 (independent): PASSES  bar -0.0020, lowest lower end -0.0009; -0.0005 [-0.0009, -0.0001]; -0.0005 [-0.0009, -0.0001]; -0.0005 [-0.0009, -0.0002]  [if the sample jumps anew before every layout, reading together does not hurt]
+T6 (jump): PASSES  bar -0.0020, lowest lower end -0.0001; +0.0077 [-0.0000, +0.0230]; +0.0077 [-0.0000, +0.0230]; +0.0076 [-0.0001, +0.0229]  [starting the calibration from the network's proposal loses nothing]
+T7 (jump): PASSES  bar +0.0000, lowest lower end +0.0029; +0.0038 [+0.0030, +0.0046]; +0.0037 [+0.0029, +0.0044]; +0.0041 [+0.0033, +0.0049]  [the planner network adds to physics at equal time]
+T8 (jump): PASSES  bar +0.0000, lowest lower end +0.0071; +0.0159 [+0.0072, +0.0321]; +0.0158 [+0.0071, +0.0320]; +0.0163 [+0.0075, +0.0324]  [the new workflow prints better than the first phase's]
+done

@@ -1,0 +1,1 @@
+started 2026-12-17 02:29:50 on tg091 (NVIDIA A100-SXM4-40GB); gate plan sha256 e17227a21f69d4dbee6452f855af8528c2603d12ca3c6c446c11aeb97d407987; cleared {"git_commit": "8d9cee9bea5d36e1c22ac3f64ef4f80b7af0556e", "code_sha256": "81f2ccd4422781087135ac740b63a42cbfcdeeb40b8c64b6adb8f6060ae41309", "cleared": "2026-12-17 02:26:39"}

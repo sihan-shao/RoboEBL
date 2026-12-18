@@ -1,0 +1,19 @@
+2026-12-17 00:22:19  test: 0 of 1024 layouts identical to a training layout of some network
+2026-12-17 00:22:56  test: 1024 layouts scored; set hash 927f43d76033c5b6
+2026-12-17 00:22:56  H1 test split: route beats physics at equal time: PASSES
+2026-12-17 00:22:56  H2 test split: route non-inferior to the default full method: PASSES
+2026-12-17 00:22:56  H3 test split: route non-inferior to physics 500: PASSES
+2026-12-17 00:23:10  unseen glyphs: 500 layouts scored; set hash 0a88f1e3782aef6a
+2026-12-17 00:23:11  H4 glyphs: PASSES
+2026-12-17 00:23:20  unseen regimes: 500 layouts scored; set hash 571b367577b8fa95
+2026-12-17 00:23:20  H4 regimes: PASSES
+2026-12-17 00:24:30  table C (carried over): set hash 7d814cd730a0e2e0; planning seconds (uncompiled src solvers, GPU) {"full method (table C)": [25.6], "route (unet_m)": [1.0, 1.0, 1.0], "M1 network, own deployment": [0.9, 0.9, 0.9], "physics 500": [3.8], "physics, equal time to the route": [1.5], "physics, equal time to M1 own": [1.9], "previous network + 35 steps (as frozen)": [0.4]}
+2026-12-17 00:24:30  table C (carried over): 42 of 1280 layouts identical to a training layout of some network
+2026-12-17 00:24:30  reproduction: full method {'mean': 0.7701707372441888, 'archived_mean': 0.7701847611926496, 'mean_abs_difference': 5.866196006536484e-05, 'max_abs_difference': 0.004854381084442139}
+2026-12-17 00:24:30  H5 table C (carried over): PASSES
+2026-12-17 00:25:39  table C (fresh draw): set hash cfb5fca95656f6f3; planning seconds (uncompiled src solvers, GPU) {"full method (table C)": [25.6], "route (unet_m)": [1.0, 1.0, 1.0], "M1 network, own deployment": [0.9, 0.9, 0.9], "physics 500": [3.8], "physics, equal time to the route": [1.5], "physics, equal time to M1 own": [1.9], "previous network + 35 steps (as frozen)": [0.4]}
+2026-12-17 00:25:39  table C (fresh draw): 52 of 1280 layouts identical to a training layout of some network
+2026-12-17 00:25:39  H5 table C (fresh draw): FAILS
+2026-12-17 00:25:53  test halo 10-17: 1024 layouts scored; set hash 0926ac067edcb48f
+2026-12-17 00:25:54  H6 halo 10-17: route non-inferior to the default full method: FAILS (descriptive: an earlier hypothesis failed)
+2026-12-17 00:25:54  done

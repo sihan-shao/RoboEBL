@@ -1,0 +1,14 @@
+tuning       grid start, stopped when converged           steps   9.6  posterior above today's: median +0.000 max +0.010  within 0.5: 100.0%
+tuning       network start, stopped when converged, seed 0 steps   2.9  posterior above today's: median +0.001 max +0.009  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [2.5, 0.2, 3.0, 0.3, 0.3, 0.9, 0.4, 0.4, 0.4]}
+tuning       network start without the grid's check, seed 0 steps   2.9  posterior above today's: median +0.001 max +0.009  within 0.5: 100.0%
+tuning       network start, stopped when converged, seed 1 steps   2.9  posterior above today's: median +0.001 max +0.009  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [2.1, 0.2, 2.9, 0.5, 0.4, 0.7, 0.5, 0.4, 0.4]}
+tuning       network start without the grid's check, seed 1 steps   2.9  posterior above today's: median +0.001 max +0.009  within 0.5: 100.0%
+tuning       network start, stopped when converged, seed 2 steps   3.0  posterior above today's: median +0.000 max +0.008  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [2.4, 0.2, 2.6, 0.4, 0.4, 0.7, 0.4, 0.5, 0.5]}
+tuning       network start without the grid's check, seed 2 steps   3.0  posterior above today's: median +0.000 max +0.008  within 0.5: 100.0%
+development  grid start, stopped when converged           steps   9.6  posterior above today's: median +0.001 max +0.010  within 0.5: 100.0%
+development  network start, stopped when converged, seed 0 steps   2.9  posterior above today's: median +0.001 max +0.010  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [1.9, 0.2, 2.8, 0.4, 0.5, 0.9, 0.4, 0.4, 0.6]}
+development  network start without the grid's check, seed 0 steps   2.9  posterior above today's: median +0.001 max +0.010  within 0.5: 100.0%
+development  network start, stopped when converged, seed 1 steps   2.9  posterior above today's: median +0.000 max +0.009  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [1.9, 0.2, 2.9, 0.4, 0.5, 0.8, 0.4, 0.5, 0.5]}
+development  network start without the grid's check, seed 1 steps   2.9  posterior above today's: median +0.000 max +0.009  within 0.5: 100.0%
+development  network start, stopped when converged, seed 2 steps   2.9  posterior above today's: median +0.001 max +0.010  within 0.5: 100.0%  {'trusted': 1.0, 'proposal_off_in_fine_units': [1.7, 0.2, 2.7, 0.4, 0.4, 0.8, 0.4, 0.5, 0.5]}
+development  network start without the grid's check, seed 2 steps   2.9  posterior above today's: median +0.001 max +0.010  within 0.5: 100.0%

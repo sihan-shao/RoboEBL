@@ -1,0 +1,1007 @@
+[
+ {
+  "hypothesis": "R gate2: adaptive route minus frozen route (registered, reported whatever G1-G3 do)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -3.0404210090637208e-05,
+    "iou_low": -7.571401000022889e-05,
+    "iou_high": 1.6290041804313654e-05,
+    "iou_ok": true,
+    "expected_diff": 2.0609823638121805e-05,
+    "expected_low": 2.1995675400406373e-06,
+    "expected_high": 3.790844504880035e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0030275942927065,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 4.611313343048095e-06,
+    "iou_low": -3.593956828117371e-05,
+    "iou_high": 4.498650729656217e-05,
+    "iou_ok": true,
+    "expected_diff": 1.875253224831286e-05,
+    "expected_low": 1.5910983542224398e-06,
+    "expected_high": 3.552807565564995e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0032248862098345,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -5.657196044921875e-06,
+    "iou_low": -5.411060154438019e-05,
+    "iou_high": 4.942722171545028e-05,
+    "iou_ok": true,
+    "expected_diff": 1.590305999031372e-05,
+    "expected_low": -9.193570015928549e-07,
+    "expected_high": 3.077911381388454e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0030298882833144,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "gate2: frozen route against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0005763075947761535,
+    "iou_low": -0.0010645934894680977,
+    "iou_high": -4.337592869997027e-05,
+    "iou_ok": true,
+    "expected_diff": -0.0014065242937518355,
+    "expected_low": -0.0015234892146160958,
+    "expected_high": -0.0012915716045245461,
+    "expected_ok": true,
+    "writing_ratio": 1.022484478167343,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0006272033452987671,
+    "iou_low": -0.0010969574689865113,
+    "iou_high": -0.00012805281579494492,
+    "iou_ok": true,
+    "expected_diff": -0.0014815509039749015,
+    "expected_low": -0.0016108980032228817,
+    "expected_high": -0.0013567523892449875,
+    "expected_ok": true,
+    "writing_ratio": 1.0224851321794424,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0009988966584205628,
+    "iou_low": -0.0015676626279950141,
+    "iou_high": -0.0004143592387437821,
+    "iou_ok": true,
+    "expected_diff": -0.0014349241106829638,
+    "expected_low": -0.0015596831187541574,
+    "expected_high": -0.0013130190479122947,
+    "expected_ok": true,
+    "writing_ratio": 1.0213973465551909,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "gate2: adaptive, every layout exits after round 1 against the same bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0016191098690032958,
+    "iou_low": -0.002257978256046772,
+    "iou_high": -0.0008702054038643839,
+    "iou_ok": false,
+    "expected_diff": -0.0016464126390576444,
+    "expected_low": -0.00180001024193562,
+    "expected_high": -0.0015014583775434748,
+    "expected_ok": true,
+    "writing_ratio": 1.0285118863756004,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0014951478242874146,
+    "iou_low": -0.001995965313911438,
+    "iou_high": -0.0009734817653894425,
+    "iou_ok": true,
+    "expected_diff": -0.0016979456647608219,
+    "expected_low": -0.0018514006617936368,
+    "expected_high": -0.0015490716193716407,
+    "expected_ok": true,
+    "writing_ratio": 1.0284901731739018,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.00208664745092392,
+    "iou_low": -0.002795055142045021,
+    "iou_high": -0.0014050626665353778,
+    "iou_ok": false,
+    "expected_diff": -0.0016918677925402506,
+    "expected_low": -0.0018590772385960405,
+    "expected_high": -0.0015324594056857104,
+    "expected_ok": true,
+    "writing_ratio": 1.02710340591843,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "gate2: route 100 (fixed steps, M6 rung) against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00020320814847946166,
+    "iou_low": -0.00033628650307655333,
+    "iou_high": 0.0008547909513115876,
+    "iou_ok": true,
+    "expected_diff": -0.001577698596738229,
+    "expected_low": -0.001705911371920986,
+    "expected_high": -0.0014543050089874158,
+    "expected_ok": true,
+    "writing_ratio": 1.021264353194787,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -4.0260732173919676e-05,
+    "iou_low": -0.0005393130853772164,
+    "iou_high": 0.0004889874964952468,
+    "iou_ok": true,
+    "expected_diff": -0.0016698751668110308,
+    "expected_low": -0.0018141475074479538,
+    "expected_high": -0.0015314922290730394,
+    "expected_ok": true,
+    "writing_ratio": 1.021191398145104,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.00029790037870407106,
+    "iou_low": -0.0007734154343605041,
+    "iou_high": 0.0001872153803706169,
+    "iou_ok": true,
+    "expected_diff": -0.0016023875971096055,
+    "expected_low": -0.0017384620674012002,
+    "expected_high": -0.0014697087925333097,
+    "expected_ok": true,
+    "writing_ratio": 1.0199899452179846,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "G1 gate set: adaptive route non-inferior to the default full method",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0006067118048667907,
+    "iou_low": -0.0010941428959369659,
+    "iou_high": -6.956498473882732e-05,
+    "iou_ok": true,
+    "expected_diff": -0.0013859144701137138,
+    "expected_low": -0.0015049186216416414,
+    "expected_high": -0.0012704614057939415,
+    "expected_ok": true,
+    "writing_ratio": 1.0255801463378234,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.000622592031955719,
+    "iou_low": -0.0010889164909720422,
+    "iou_high": -0.00012920355200767526,
+    "iou_ok": true,
+    "expected_diff": -0.0014627983717265887,
+    "expected_low": -0.0015936345521186982,
+    "expected_high": -0.0013366698494793544,
+    "expected_ok": true,
+    "writing_ratio": 1.0257825303819688,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0010045538544654845,
+    "iou_low": -0.0015770849704742431,
+    "iou_high": -0.000416856308281422,
+    "iou_ok": true,
+    "expected_diff": -0.0014190210506926503,
+    "expected_low": -0.0015467998977200643,
+    "expected_high": -0.0012948524789080998,
+    "expected_ok": true,
+    "writing_ratio": 1.024492066408127,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "G2 gate set: at least 3.0x faster than physics 500 on one CPU thread and in GPU batches, every seed and timing block",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "share": 0.505,
+    "cpu_speed_up": 3.353401184472439,
+    "batch_speed_up": 3.917218602618029
+   },
+   {
+    "seed": 1,
+    "share": 0.495,
+    "cpu_speed_up": 3.3659628627734346,
+    "batch_speed_up": 3.9216617517674597
+   },
+   {
+    "seed": 2,
+    "share": 0.495,
+    "cpu_speed_up": 3.3659628627734346,
+    "batch_speed_up": 3.9217756233828314
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "gate2: physics 400 against the default's bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0012327346801757812,
+    "iou_low": -0.0020268044501543046,
+    "iou_high": -0.00040287745893001573,
+    "iou_ok": false,
+    "expected_diff": -0.0037682426827186015,
+    "expected_low": -0.004096393210325686,
+    "expected_high": -0.0034613960249131226,
+    "expected_ok": false,
+    "writing_ratio": 1.038436814288752,
+    "writing_ok": false
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "gate2: physics 450 against the default's bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0011310545802116394,
+    "iou_low": -0.001872788853943348,
+    "iou_high": -0.000318204765021801,
+    "iou_ok": true,
+    "expected_diff": -0.0031658537990493325,
+    "expected_low": -0.0034695689790920584,
+    "expected_high": -0.002885180178016529,
+    "expected_ok": false,
+    "writing_ratio": 1.0299852775336316,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "gate2: physics 500 against the default's bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.00037501847743988035,
+    "iou_low": -0.0010627990648150443,
+    "iou_high": 0.0003658318817615509,
+    "iou_ok": true,
+    "expected_diff": -0.002538836017736876,
+    "expected_low": -0.002761499363406614,
+    "expected_high": -0.002327637655170587,
+    "expected_ok": true,
+    "writing_ratio": 1.0292211297967453,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "R fresh glyphs: adaptive route minus frozen route (registered, reported whatever G1-G3 do)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -6.481361389160157e-05,
+    "iou_low": -0.0001280110293221705,
+    "iou_high": -8.02347889865752e-07,
+    "iou_ok": true,
+    "expected_diff": 3.965188175416068e-05,
+    "expected_low": 1.7399765612512994e-05,
+    "expected_high": 6.319016039105072e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0057172391360616,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -6.968474388122559e-05,
+    "iou_low": -0.00013148624160477478,
+    "iou_high": -7.000893641772101e-06,
+    "iou_ok": true,
+    "expected_diff": 1.4087495592803867e-05,
+    "expected_low": -1.1696304390794152e-05,
+    "expected_high": 3.9977700895497925e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0055511592619586,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -2.4263381958007813e-05,
+    "iou_low": -8.321055248612797e-05,
+    "iou_high": 3.565143697557121e-05,
+    "iou_ok": true,
+    "expected_diff": -6.386201974779571e-07,
+    "expected_low": -2.400957949863607e-05,
+    "expected_high": 2.2344185091295248e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.0052133118499027,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh glyphs: frozen route against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0004080045223236084,
+    "iou_low": 0.00017232494236058492,
+    "iou_high": 0.0006470014474573275,
+    "iou_ok": true,
+    "expected_diff": 0.0007866379444956608,
+    "expected_low": 0.0006330330605391408,
+    "expected_high": 0.0009394378438471713,
+    "expected_ok": true,
+    "writing_ratio": 0.9865784311975871,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.000592146873474121,
+    "iou_low": 0.0003589529241162059,
+    "iou_high": 0.0008309464133476132,
+    "iou_ok": true,
+    "expected_diff": 0.0007439550363003123,
+    "expected_low": 0.0005831407424299883,
+    "expected_high": 0.0009060797810334115,
+    "expected_ok": true,
+    "writing_ratio": 0.9874682217654339,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0004545189142227173,
+    "iou_low": 0.0002118459807393657,
+    "iou_high": 0.0007043366945283767,
+    "iou_ok": true,
+    "expected_diff": 0.0007502294700017172,
+    "expected_low": 0.0005639937771365956,
+    "expected_high": 0.0009236236285674078,
+    "expected_ok": true,
+    "writing_ratio": 0.9872139958889062,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh glyphs: adaptive, every layout exits after round 1 against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00020839262008666992,
+    "iou_low": -3.9588819331963e-05,
+    "iou_high": 0.0004615672230311841,
+    "iou_ok": true,
+    "expected_diff": 0.000751400124235317,
+    "expected_low": 0.0005882930478508853,
+    "expected_high": 0.0009146186888183384,
+    "expected_ok": true,
+    "writing_ratio": 0.9932659345437317,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.00042913949489593504,
+    "iou_low": 0.00015995004215863716,
+    "iou_high": 0.0007035329369103122,
+    "iou_ok": true,
+    "expected_diff": 0.0006865110535690406,
+    "expected_low": 0.0005130586247758114,
+    "expected_high": 0.0008615520481339248,
+    "expected_ok": true,
+    "writing_ratio": 0.9939970570150605,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.00021772897243499756,
+    "iou_low": -0.00010650821175801555,
+    "iou_high": 0.0005315558068605561,
+    "iou_ok": true,
+    "expected_diff": 0.0005765080626440449,
+    "expected_low": 0.00030320879247751646,
+    "expected_high": 0.0008076694238654924,
+    "expected_ok": true,
+    "writing_ratio": 0.9933015456349238,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh glyphs: route 100 (fixed steps, M6 rung) against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0005030530691146851,
+    "iou_low": 0.0002809892275339418,
+    "iou_high": 0.0007397361259061957,
+    "iou_ok": true,
+    "expected_diff": 0.0007010301792923552,
+    "expected_low": 0.0005451876459420396,
+    "expected_high": 0.0008544538797757823,
+    "expected_ok": true,
+    "writing_ratio": 0.9851620182971246,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0006628390550613403,
+    "iou_low": 0.0004293942706457674,
+    "iou_high": 0.0009053267206952653,
+    "iou_ok": true,
+    "expected_diff": 0.0006569923554422745,
+    "expected_low": 0.0004908814495072801,
+    "expected_high": 0.000823580448007244,
+    "expected_ok": true,
+    "writing_ratio": 0.9860591906629178,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0005870670080184937,
+    "iou_low": 0.00032669868760280016,
+    "iou_high": 0.0008491658643007928,
+    "iou_ok": true,
+    "expected_diff": 0.0006715280441532236,
+    "expected_low": 0.00047646943774051027,
+    "expected_high": 0.0008496526456199208,
+    "expected_ok": true,
+    "writing_ratio": 0.9858409003522172,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "G3 glyphs: adaptive route against physics 500",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0003431909084320068,
+    "iou_low": 0.00011142121232240186,
+    "iou_high": 0.0005798666025834914,
+    "iou_ok": true,
+    "expected_diff": 0.0008262898262498215,
+    "expected_low": 0.0006691871295872428,
+    "expected_high": 0.0009824465614082965,
+    "expected_ok": true,
+    "writing_ratio": 0.9922189360152244,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0005224621295928955,
+    "iou_low": 0.00028162289412383816,
+    "iou_high": 0.0007676032620892994,
+    "iou_ok": true,
+    "expected_diff": 0.0007580425318931161,
+    "expected_low": 0.0005916491287183208,
+    "expected_high": 0.0009250295703599301,
+    "expected_ok": true,
+    "writing_ratio": 0.9929498151305769,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.00043025553226470946,
+    "iou_low": 0.0001801897780319979,
+    "iou_high": 0.0006908017103668149,
+    "iou_ok": true,
+    "expected_diff": 0.0007495908498042392,
+    "expected_low": 0.0005583363593724808,
+    "expected_high": 0.0009283556384186777,
+    "expected_ok": true,
+    "writing_ratio": 0.9923606503120636,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "R fresh regimes: adaptive route minus frozen route (registered, reported whatever G1-G3 do)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.00010081350803375243,
+    "iou_low": -0.000178730451477078,
+    "iou_high": -2.1868312205990367e-05,
+    "iou_ok": true,
+    "expected_diff": -0.00018989799435522326,
+    "expected_low": -0.0002306961328990538,
+    "expected_high": -0.000151316194025489,
+    "expected_ok": true,
+    "writing_ratio": 1.0137148074544997,
+    "writing_ok": false
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.00015917563438415527,
+    "iou_low": -0.00026618049199105703,
+    "iou_high": -5.988198073835454e-05,
+    "iou_ok": true,
+    "expected_diff": -0.00016231947559811898,
+    "expected_low": -0.00019700106088186976,
+    "expected_high": -0.00012910035766224557,
+    "expected_ok": true,
+    "writing_ratio": 1.0123422002290554,
+    "writing_ok": false
+   },
+   {
+    "seed": 2,
+    "iou_diff": -6.463885307312012e-05,
+    "iou_low": -0.00013388257147377302,
+    "iou_high": 1.2364179461651967e-05,
+    "iou_ok": true,
+    "expected_diff": -0.00011418791766449066,
+    "expected_low": -0.00014119743794967189,
+    "expected_high": -8.806885288559003e-05,
+    "expected_ok": true,
+    "writing_ratio": 1.012428524514754,
+    "writing_ok": false
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh regimes: frozen route against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00026060116291046144,
+    "iou_low": 8.48655782802696e-05,
+    "iou_high": 0.00042221766015988613,
+    "iou_ok": true,
+    "expected_diff": 0.0018736259374944682,
+    "expected_low": 0.0017353185045682355,
+    "expected_high": 0.002023637102410253,
+    "expected_ok": true,
+    "writing_ratio": 0.9987451705435404,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0002372586727142334,
+    "iou_low": 8.808509750335395e-05,
+    "iou_high": 0.00038173450610282637,
+    "iou_ok": true,
+    "expected_diff": 0.001699246940691244,
+    "expected_low": 0.0015630564858129202,
+    "expected_high": 0.0018450103111772006,
+    "expected_ok": true,
+    "writing_ratio": 0.9948803154733021,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0002173811197280884,
+    "iou_low": 4.1034965192129793e-05,
+    "iou_high": 0.00038391105167870175,
+    "iou_ok": true,
+    "expected_diff": 0.0018234662755528585,
+    "expected_low": 0.0016858115064222047,
+    "expected_high": 0.0019726715781023356,
+    "expected_ok": true,
+    "writing_ratio": 0.9988034618526687,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh regimes: adaptive, every layout exits after round 1 against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 5.259037017822266e-05,
+    "iou_low": -0.00014161547532361247,
+    "iou_high": 0.00023316900068593612,
+    "iou_ok": true,
+    "expected_diff": 0.0015545268154326791,
+    "expected_low": 0.0014018892348309916,
+    "expected_high": 0.0017163535998663485,
+    "expected_ok": true,
+    "writing_ratio": 1.015437553362039,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.00014078187942504882,
+    "iou_low": -0.0003576626630309841,
+    "iou_high": 6.259103075331741e-05,
+    "iou_ok": true,
+    "expected_diff": 0.001205129691291368,
+    "expected_low": 0.0010380918190889606,
+    "expected_high": 0.00137930602077198,
+    "expected_ok": true,
+    "writing_ratio": 1.0108653403192815,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 3.3876657485961914e-05,
+    "iou_low": -0.00014063941071495938,
+    "iou_high": 0.00020749674586113535,
+    "iou_ok": true,
+    "expected_diff": 0.0014764813943125262,
+    "expected_low": 0.0013165328025331379,
+    "expected_high": 0.0016453307902141257,
+    "expected_ok": true,
+    "writing_ratio": 1.014701694686216,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh regimes: route 100 (fixed steps, M6 rung) against the same bars (descriptive)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00024050593376159668,
+    "iou_low": 6.230316130372555e-05,
+    "iou_high": 0.0004089299899392514,
+    "iou_ok": true,
+    "expected_diff": 0.001644298214897768,
+    "expected_low": 0.0014946501746632439,
+    "expected_high": 0.0018047188570452042,
+    "expected_ok": true,
+    "writing_ratio": 0.9948378101140642,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0002701849937438965,
+    "iou_low": 9.359264931960674e-05,
+    "iou_high": 0.00043833048795776833,
+    "iou_ok": true,
+    "expected_diff": 0.0014829292368885244,
+    "expected_low": 0.001336786106608205,
+    "expected_high": 0.0016404208802425048,
+    "expected_ok": true,
+    "writing_ratio": 0.9900288078229518,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.00024496173858642577,
+    "iou_low": 7.323908694753375e-05,
+    "iou_high": 0.00041340922686408774,
+    "iou_ok": true,
+    "expected_diff": 0.0016042383068763826,
+    "expected_low": 0.0014532050109560722,
+    "expected_high": 0.001766517045829377,
+    "expected_ok": true,
+    "writing_ratio": 0.9951605928637679,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "G3 regimes: adaptive route against physics 500",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00015978765487670898,
+    "iou_low": -2.90376743801388e-05,
+    "iou_high": 0.00033387858124861295,
+    "iou_ok": true,
+    "expected_diff": 0.001683727943139245,
+    "expected_low": 0.0015316549306474668,
+    "expected_high": 0.001839212077658622,
+    "expected_ok": true,
+    "writing_ratio": 1.0124427682536565,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 7.808303833007813e-05,
+    "iou_low": -0.0001249978989066471,
+    "iou_high": 0.0002638412073263126,
+    "iou_ok": true,
+    "expected_diff": 0.001536927465093125,
+    "expected_low": 0.0013970502692968833,
+    "expected_high": 0.0016893203172092942,
+    "expected_ok": true,
+    "writing_ratio": 1.0071593275308195,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.00015274226665496827,
+    "iou_low": -3.0412409267948886e-06,
+    "iou_high": 0.00030783087641773297,
+    "iou_ok": true,
+    "expected_diff": 0.0017092783578883679,
+    "expected_low": 0.0015695912245372785,
+    "expected_high": 0.0018587861093343088,
+    "expected_ok": true,
+    "writing_ratio": 1.0112171151637257,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "R fresh crosses: adaptive route minus frozen route (registered, reported whatever G1-G3 do)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0,
+    "iou_low": 0.0,
+    "iou_high": 0.0,
+    "iou_ok": true,
+    "expected_diff": -3.3680014169741313e-06,
+    "expected_low": -1.0269586626122685e-05,
+    "expected_high": 2.863421898831344e-06,
+    "expected_ok": true,
+    "writing_ratio": 1.0001318804831842,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0,
+    "iou_low": 0.0,
+    "iou_high": 0.0,
+    "iou_ok": true,
+    "expected_diff": -4.491883883172454e-06,
+    "expected_low": -1.284760969550972e-05,
+    "expected_high": 2.896960748183213e-06,
+    "expected_ok": true,
+    "writing_ratio": 1.0001122190606884,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0,
+    "iou_low": 0.0,
+    "iou_high": 0.0,
+    "iou_ok": true,
+    "expected_diff": -1.2743955537617647e-05,
+    "expected_low": -2.3985582989502104e-05,
+    "expected_high": -3.938632157692708e-06,
+    "expected_ok": true,
+    "writing_ratio": 1.0001072771564112,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh crosses: frozen route against the same bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00037133854627609253,
+    "iou_low": -0.0008999795794486999,
+    "iou_high": 0.0016112891152501101,
+    "iou_ok": true,
+    "expected_diff": -0.0014191610809447244,
+    "expected_low": -0.0017467162503326018,
+    "expected_high": -0.0010868209488020693,
+    "expected_ok": true,
+    "writing_ratio": 1.0075541479828463,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0003297901153564453,
+    "iou_low": -0.0009806012108922006,
+    "iou_high": 0.0016591747105121604,
+    "iou_ok": true,
+    "expected_diff": -0.0017580072507615077,
+    "expected_low": -0.002170564877825454,
+    "expected_high": -0.0013438189017439298,
+    "expected_ok": false,
+    "writing_ratio": 1.0094579122275584,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0015712106227874756,
+    "iou_low": 0.0004235844060778618,
+    "iou_high": 0.0027420097395777702,
+    "iou_ok": true,
+    "expected_diff": -0.0011981981141814058,
+    "expected_low": -0.0015520090479931579,
+    "expected_high": -0.000839621508649263,
+    "expected_ok": true,
+    "writing_ratio": 1.0089575187542983,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh crosses: adaptive, every layout exits after round 1 against the same bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0023632475733757017,
+    "iou_low": -0.0037822114914655685,
+    "iou_high": -0.0009739561662077904,
+    "iou_ok": false,
+    "expected_diff": -0.0030576689884577023,
+    "expected_low": -0.0035229588922249355,
+    "expected_high": -0.002595527858294188,
+    "expected_ok": false,
+    "writing_ratio": 1.0126966320591264,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0030602949261665344,
+    "iou_low": -0.004544160655140877,
+    "iou_high": -0.0015790129169821747,
+    "iou_ok": false,
+    "expected_diff": -0.0037125942115689404,
+    "expected_low": -0.004333723939871095,
+    "expected_high": -0.0031214543991247958,
+    "expected_ok": false,
+    "writing_ratio": 1.0145009249801715,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0009218441843986511,
+    "iou_low": -0.002286387684941292,
+    "iou_high": 0.0004668125718832016,
+    "iou_ok": false,
+    "expected_diff": -0.0027900588358052794,
+    "expected_low": -0.00328601496458662,
+    "expected_high": -0.00229525358852877,
+    "expected_ok": false,
+    "writing_ratio": 1.0144214510597074,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh crosses: route 100 (fixed steps, M6 rung) against the same bars (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.000798403799533844,
+    "iou_low": -0.002087661202251911,
+    "iou_high": 0.00047799288928508725,
+    "iou_ok": false,
+    "expected_diff": -0.0020766308280644012,
+    "expected_low": -0.002415462511928501,
+    "expected_high": -0.0017339302200122034,
+    "expected_ok": false,
+    "writing_ratio": 1.0060828204199959,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.001039680540561676,
+    "iou_low": -0.0024694514483213424,
+    "iou_high": 0.00037899274080991664,
+    "iou_ok": false,
+    "expected_diff": -0.002421430307267381,
+    "expected_low": -0.0028277259566665044,
+    "expected_high": -0.00200868760322845,
+    "expected_ok": false,
+    "writing_ratio": 1.0075756924630874,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0006873942017555237,
+    "iou_low": -0.0005573539555072785,
+    "iou_high": 0.001953594249486923,
+    "iou_ok": true,
+    "expected_diff": -0.0017578483651074495,
+    "expected_low": -0.002129672107651446,
+    "expected_high": -0.0013787949427325563,
+    "expected_ok": false,
+    "writing_ratio": 1.0081076004686151,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ },
+ {
+  "hypothesis": "fresh crosses: adaptive route against physics 500 (descriptive)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00037133854627609253,
+    "iou_low": -0.0008999795794486999,
+    "iou_high": 0.0016112891152501101,
+    "iou_ok": true,
+    "expected_diff": -0.0014225290823616985,
+    "expected_low": -0.001752021887755857,
+    "expected_high": -0.0010902988696047734,
+    "expected_ok": true,
+    "writing_ratio": 1.0076870247107164,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0003297901153564453,
+    "iou_low": -0.0009806012108922006,
+    "iou_high": 0.0016591747105121604,
+    "iou_ok": true,
+    "expected_diff": -0.0017624991346446798,
+    "expected_low": -0.00217690362424195,
+    "expected_high": -0.0013494861021820868,
+    "expected_ok": false,
+    "writing_ratio": 1.0095711926462732,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0015712106227874756,
+    "iou_low": 0.0004235844060778618,
+    "iou_high": 0.0027420097395777702,
+    "iou_ok": true,
+    "expected_diff": -0.001210942069719023,
+    "expected_low": -0.0015653296371289376,
+    "expected_high": -0.0008513738764712128,
+    "expected_ok": true,
+    "writing_ratio": 1.00906575684785,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ }
+]

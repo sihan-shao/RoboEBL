@@ -1,0 +1,385 @@
+{
+ "route": {
+  "budget": 125,
+  "rounds": 2,
+  "steps": 57,
+  "final": 10,
+  "penalty": 0.0015,
+  "start": "soft",
+  "weights": "soft",
+  "threshold": 0.0,
+  "rate": 0.05
+ },
+ "networks": [
+  "checkpoints/next/m2_unet_m_gh_s0.pt",
+  "checkpoints/next/m2_unet_m_gh_s1.pt",
+  "checkpoints/next/m2_unet_m_gh_s2.pt"
+ ],
+ "rule": {
+  "signal": "mix",
+  "rule": {
+   "weights": [
+    -0.002040090274087236,
+    -0.0008897201769760359,
+    0.003959762445153357,
+    0.00012832290789337292,
+    3.5722499456460966e-05,
+    0.00039563945461363416
+   ],
+   "mean": [
+    -6.7909786894181945,
+    -0.7787977830656406,
+    -2.6505719571208797,
+    -3.0518129680637,
+    -1.324670320888798,
+    -0.7706166671458259
+   ],
+   "scale": [
+    2.2428150847232406,
+    1.1266076000999707,
+    1.2760540666030533,
+    0.6212104827632422,
+    0.5182887253026202,
+    0.5863816502462226
+   ],
+   "bias": 0.0017650511722358878,
+   "threshold": 0.0009930823597032307
+  },
+  "development": {
+   "margin": 0.0005117059139831071,
+   "slack": 0.00033169316660762015,
+   "share": {
+    "seen": 0.5286624203821656,
+    "crosses": 0.9899999999999999,
+    "dev_regimes": 0.6146666666666666
+   }
+  },
+  "frozen_route": {
+   "margin": 0.000526964308753325,
+   "slack": 0.00033872964102513257
+  }
+ },
+ "physics_500": {
+  "budget": 500,
+  "rounds": 2,
+  "steps": 237,
+  "final": 25,
+  "penalty": 0.0015,
+  "start": "shifted",
+  "rate": 0.03
+ },
+ "default": {
+  "rounds": 5,
+  "steps": 600,
+  "final": 200,
+  "penalty": 0.0003,
+  "start": "plain",
+  "rate": 0.03,
+  "budget": 3200
+ },
+ "timing": {
+  "cpu, one thread, one layout": {
+   "adaptive route": {
+    "mean_ms": 30.099405553331355,
+    "median_ms": 35.044336997088976,
+    "p95_ms": 35.46009875062737,
+    "speed-up vs physics 500": [
+     3.303303944020678,
+     3.158779099427679,
+     3.4615903798827388
+    ],
+    "speed-up vs default": [
+     20.993506785347748,
+     20.073544594247117,
+     22.001486045971763
+    ]
+   },
+   "adaptive, every layout exits after round 1": {
+    "mean_ms": 24.215023540606733,
+    "median_ms": 24.20205800444819,
+    "p95_ms": 24.57411344730644,
+    "speed-up vs physics 500": [
+     4.106024712727003,
+     4.102398764748142,
+     4.109762193492641
+    ],
+    "speed-up vs default": [
+     26.09504275968021,
+     26.075790105731045,
+     26.113372323404256
+    ]
+   },
+   "adaptive, every layout runs both rounds": {
+    "mean_ms": 35.31294482445446,
+    "median_ms": 35.27525799290743,
+    "p95_ms": 35.79862146216328,
+    "speed-up vs physics 500": [
+     2.8156101274267886,
+     2.8129290548077788,
+     2.8182264343707684
+    ],
+    "speed-up vs default": [
+     17.894063433679026,
+     17.88040391501707,
+     17.906655144919288
+    ]
+   },
+   "frozen route": {
+    "mean_ms": 34.496982828053056,
+    "median_ms": 34.465195996745024,
+    "p95_ms": 35.00175500375917,
+    "speed-up vs physics 500": [
+     2.8822081505673776,
+     2.8795102480906256,
+     2.8848495060556756
+    ],
+    "speed-up vs default": [
+     18.317314237839344,
+     18.305627363450306,
+     18.328510638043376
+    ]
+   },
+   "physics 500": {
+    "mean_ms": 99.42748507699737,
+    "median_ms": 99.31834950111806,
+    "p95_ms": 100.87806589799584
+   },
+   "default full method": {
+    "mean_ms": 631.8920747187955,
+    "median_ms": 631.7535679991124,
+    "p95_ms": 636.468205050187
+   }
+  },
+  "gpu, one layout": {
+   "adaptive route": {
+    "mean_ms": 29.888458815579117,
+    "median_ms": 36.293870500230696,
+    "p95_ms": 36.56776445059222,
+    "speed-up vs physics 500": [
+     4.115311178467649,
+     3.889788110252826,
+     4.368148090963143
+    ],
+    "speed-up vs default": [
+     25.838752281048077,
+     24.41964003689532,
+     27.424228990815784
+    ]
+   },
+   "adaptive, every layout exits after round 1": {
+    "mean_ms": 22.47724578857439,
+    "median_ms": 22.452251003414858,
+    "p95_ms": 22.705787408631295,
+    "speed-up vs physics 500": [
+     5.472214426442145,
+     5.467828526714984,
+     5.476591060118679
+    ],
+    "speed-up vs default": [
+     34.358323553618895,
+     34.32561140949414,
+     34.397751137981764
+    ]
+   },
+   "adaptive, every layout runs both rounds": {
+    "mean_ms": 36.448449354126446,
+    "median_ms": 36.404183992999606,
+    "p95_ms": 36.861797491292236,
+    "speed-up vs physics 500": [
+     3.374637627951584,
+     3.371189775111197,
+     3.3779626176279702
+    ],
+    "speed-up vs default": [
+     21.188294621116004,
+     21.16778740076855,
+     21.21262996788812
+    ]
+   },
+   "frozen route": {
+    "mean_ms": 34.94868616451944,
+    "median_ms": 34.90307500032941,
+    "p95_ms": 35.394825005641906,
+    "speed-up vs physics 500": [
+     3.5194544393429856,
+     3.5164310806708885,
+     3.522423489190204
+    ],
+    "speed-up vs default": [
+     22.097554104396924,
+     22.076449134988486,
+     22.123143209916535
+    ]
+   },
+   "physics 500": {
+    "mean_ms": 123.0003086709227,
+    "median_ms": 123.14958649949403,
+    "p95_ms": 124.36267551020137
+   },
+   "default full method": {
+    "mean_ms": 772.2804833980566,
+    "median_ms": 770.9251695050625,
+    "p95_ms": 779.4371840493113
+   }
+  },
+  "gpu, batches of 256": {
+   "adaptive route": {
+    "mean_ms": 0.2929824434280211,
+    "median_ms": 0.29415294727641594,
+    "p95_ms": 0.3106243474917392,
+    "speed-up vs physics 500": [
+     3.7049891868408675,
+     3.501316175774158,
+     3.9338347468051493
+    ],
+    "speed-up vs default": [
+     23.70218097005792,
+     22.33433217354565,
+     25.239086238678865
+    ]
+   },
+   "adaptive, every layout exits after round 1": {
+    "mean_ms": 0.1877318789695437,
+    "median_ms": 0.18770543164237097,
+    "p95_ms": 0.18803015216519725,
+    "speed-up vs physics 500": [
+     5.782165452097446,
+     5.7787291757156085,
+     5.785604343392918
+    ],
+    "speed-up vs default": [
+     36.990642896123745,
+     36.86750636242659,
+     37.20700901532706
+    ]
+   },
+   "adaptive, every layout runs both rounds": {
+    "mean_ms": 0.311775605598541,
+    "median_ms": 0.31164471485567447,
+    "p95_ms": 0.31246026154292394,
+    "speed-up vs physics 500": [
+     3.481660416475234,
+     3.480440428099772,
+     3.4832881068400487
+    ],
+    "speed-up vs default": [
+     22.273464538218544,
+     22.206352878991204,
+     22.40162840214841
+    ]
+   },
+   "frozen route": {
+    "mean_ms": 0.30626698717621065,
+    "median_ms": 0.3062103496063173,
+    "p95_ms": 0.30671940039042056,
+    "speed-up vs physics 500": [
+     3.5442827019762797,
+     3.5424285523704144,
+     3.5457123979748815
+    ],
+    "speed-up vs default": [
+     22.67408237240176,
+     22.60849431524126,
+     22.802654713015826
+    ]
+   },
+   "physics 500": {
+    "mean_ms": 1.0854967848350345,
+    "median_ms": 1.0851115820287305,
+    "p95_ms": 1.0878029427772162
+   },
+   "default full method": {
+    "mean_ms": 6.944322895180714,
+    "median_ms": 6.92456417382914,
+    "p95_ms": 6.93028836461167
+   },
+   "adaptive, 32 of 256 continue": {
+    "mean_ms": 0.24415398893230153,
+    "median_ms": 0.24413898438524484,
+    "p95_ms": 0.2446338689452432
+   },
+   "adaptive, 64 of 256 continue": {
+    "mean_ms": 0.24436467487210697,
+    "median_ms": 0.24421415821507253,
+    "p95_ms": 0.24507446077279837
+   },
+   "adaptive, 96 of 256 continue": {
+    "mean_ms": 0.24512369485970945,
+    "median_ms": 0.24508885158525118,
+    "p95_ms": 0.24556520606040522
+   },
+   "adaptive, 128 of 256 continue": {
+    "mean_ms": 0.2750965065085135,
+    "median_ms": 0.2750178965129635,
+    "p95_ms": 0.27560837867213195
+   },
+   "adaptive, 160 of 256 continue": {
+    "mean_ms": 0.2786343489570224,
+    "median_ms": 0.2773448515540622,
+    "p95_ms": 0.2781765423947036
+   },
+   "adaptive, 192 of 256 continue": {
+    "mean_ms": 0.2790657410107163,
+    "median_ms": 0.27895306638470174,
+    "p95_ms": 0.27961706833536937
+   },
+   "adaptive, 224 of 256 continue": {
+    "mean_ms": 0.3093544425733323,
+    "median_ms": 0.30934786525449454,
+    "p95_ms": 0.3096506110836117
+   }
+  }
+ },
+ "timing_notes": {
+  "protocol": "As M6: 64 selection layouts (16 per family) one at a time on one pinned CPU thread and on the GPU; four batches of 256 on the GPU; 2 warm-ups + 5 calls each timed alone, methods in a seeded shuffled order, 3 blocks. The adaptive route's time depends on the layouts: the mean over a set is exit + share that continues x (both - exit) for one layout at a time, and the measured batch costs for batches.",
+  "conditions": {
+   "cpu, one thread, one layout": {
+    "condition": "cpu, one thread, one layout",
+    "host": "tg095",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     72
+    ],
+    "gpu": null,
+    "load_average_after": [
+     "5.72",
+     "5.87",
+     "7.13"
+    ]
+   },
+   "gpu, one layout": {
+    "condition": "gpu, one layout",
+    "host": "tg095",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     88
+    ],
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "load_average_after": [
+     "5.01",
+     "5.34",
+     "6.64"
+    ]
+   },
+   "gpu, batches of 256": {
+    "condition": "gpu, batches of 256",
+    "host": "tg095",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     88
+    ],
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "load_average_after": [
+     "5.13",
+     "5.88",
+     "6.64"
+    ]
+   }
+  }
+ },
+ "checkpoints": {
+  "checkpoints/next/m2_unet_m_gh_s0.pt": "46b8a68f78ef78c2d1bf782040db5351dd957567bc650026e6d03b3727589241",
+  "checkpoints/next/m2_unet_m_gh_s1.pt": "182dffb97b5335ed013cf87f62f6e3c389675a970a2d88ae7515b9eafb7ac164",
+  "checkpoints/next/m2_unet_m_gh_s2.pt": "799922a1250bec9ec477d2fba3ec114dfc4e476b7253fb526dc6d7e0f39bd86d"
+ }
+}

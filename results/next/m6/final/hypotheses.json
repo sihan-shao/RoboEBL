@@ -1,0 +1,470 @@
+[
+ {
+  "hypothesis": "H1 test split: route beats physics at equal time",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.004547602206002921,
+    "iou_low": 0.003668002737686038,
+    "iou_high": 0.00548313172039343,
+    "iou_ok": true,
+    "expected_diff": 0.007883480250109383,
+    "expected_low": 0.0073095538632934895,
+    "expected_high": 0.00851491374063681,
+    "expected_ok": true,
+    "writing_ratio": 0.9418713799404244,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.004688327433541417,
+    "iou_low": 0.0038279768530628646,
+    "iou_high": 0.005598179798107594,
+    "iou_ok": true,
+    "expected_diff": 0.007921282566849583,
+    "expected_low": 0.007344812172239213,
+    "expected_high": 0.008550450919229624,
+    "expected_ok": true,
+    "writing_ratio": 0.9417738228319646,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.004446250037290156,
+    "iou_low": 0.003556101162394043,
+    "iou_high": 0.005384529805451166,
+    "iou_ok": true,
+    "expected_diff": 0.007912670073679988,
+    "expected_low": 0.007335217849106858,
+    "expected_high": 0.00854145584825467,
+    "expected_ok": true,
+    "writing_ratio": 0.9407235757720913,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H2 test split: route non-inferior to the default full method",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0003247812855988741,
+    "iou_low": -0.0009139726884313859,
+    "iou_high": 0.0003158137784339482,
+    "iou_ok": true,
+    "expected_diff": -0.001532135918354079,
+    "expected_low": -0.0016755125989071956,
+    "expected_high": -0.0013975962830358344,
+    "expected_ok": true,
+    "writing_ratio": 1.0222361949456145,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.00018405605806037784,
+    "iou_low": -0.0007620658419909887,
+    "iou_high": 0.000418617973627988,
+    "iou_ok": true,
+    "expected_diff": -0.0014943336016138805,
+    "expected_low": -0.0016295214240676563,
+    "expected_high": -0.001369690099802005,
+    "expected_ok": true,
+    "writing_ratio": 1.0221303138142142,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.00042613345431163907,
+    "iou_low": -0.0010405945329694077,
+    "iou_high": 0.00021383074490586264,
+    "iou_ok": true,
+    "expected_diff": -0.001502946094783475,
+    "expected_low": -0.0016365484241155363,
+    "expected_high": -0.001375727198600364,
+    "expected_ok": true,
+    "writing_ratio": 1.0209904548259245,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H3 test split: route non-inferior to physics 500",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00013886968372389674,
+    "iou_low": -0.0003766440830077045,
+    "iou_high": 0.000678894991870038,
+    "iou_ok": true,
+    "expected_diff": 0.001092150067634595,
+    "expected_low": 0.000907229454246238,
+    "expected_high": 0.0012898726686990504,
+    "expected_ok": true,
+    "writing_ratio": 0.9930159123576406,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.000279594911262393,
+    "iou_low": -0.0002002193868975155,
+    "iou_high": 0.0007697949869907458,
+    "iou_ok": true,
+    "expected_diff": 0.0011299523843747935,
+    "expected_low": 0.0009502531223817882,
+    "expected_high": 0.0013188082374137882,
+    "expected_ok": true,
+    "writing_ratio": 0.9929130578032638,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 3.7517515011131763e-05,
+    "iou_low": -0.00048434990749228745,
+    "iou_high": 0.0005733255820814519,
+    "iou_ok": true,
+    "expected_diff": 0.0011213398912051989,
+    "expected_low": 0.0009423758669729245,
+    "expected_high": 0.0013069488347028277,
+    "expected_ok": true,
+    "writing_ratio": 0.9918057813060981,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H4 glyphs",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.004146186113357544,
+    "iou_low": 0.003653568321466446,
+    "iou_high": 0.004657502925395965,
+    "iou_ok": true,
+    "expected_diff": 0.006376153279312851,
+    "expected_low": 0.005932105348315337,
+    "expected_high": 0.00684741344564564,
+    "expected_ok": true,
+    "writing_ratio": 0.9342331270112648,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.004296036005020142,
+    "iou_low": 0.003798948466777801,
+    "iou_high": 0.004811092334985733,
+    "iou_ok": true,
+    "expected_diff": 0.006359382725092422,
+    "expected_low": 0.00591320361804731,
+    "expected_high": 0.00683279712746243,
+    "expected_ok": true,
+    "writing_ratio": 0.935112594070923,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.004149830818176269,
+    "iou_low": 0.003658070772886276,
+    "iou_high": 0.004665954753756523,
+    "iou_ok": true,
+    "expected_diff": 0.006323205133210595,
+    "expected_low": 0.005887201961727423,
+    "expected_high": 0.006784510482333576,
+    "expected_ok": true,
+    "writing_ratio": 0.9338351725706149,
+    "writing_ok": true
+   }
+  ],
+  "vs_physics_500": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0006067987680435181,
+    "iou_low": 0.0003739142030477524,
+    "iou_high": 0.0008383148938417434,
+    "iou_ok": true,
+    "expected_diff": 0.0008469362327925412,
+    "expected_low": 0.000705455139217681,
+    "expected_high": 0.0009927751688602318,
+    "expected_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0007566486597061158,
+    "iou_low": 0.000529251492023468,
+    "iou_high": 0.0009920593500137326,
+    "iou_ok": true,
+    "expected_diff": 0.0008301656785721124,
+    "expected_low": 0.0006810879093116264,
+    "expected_high": 0.000980680245988889,
+    "expected_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0006104434728622436,
+    "iou_low": 0.0003747338026762009,
+    "iou_high": 0.0008460303395986556,
+    "iou_ok": true,
+    "expected_diff": 0.0007939880866902844,
+    "expected_low": 0.0006479558231743542,
+    "expected_high": 0.0009412751477787253,
+    "expected_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H4 regimes",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": 0.0025931302309036256,
+    "iou_low": 0.002243671944737434,
+    "iou_high": 0.0029615551412105552,
+    "iou_ok": true,
+    "expected_diff": 0.006444020045517428,
+    "expected_low": 0.006150834126639923,
+    "expected_high": 0.006733998152453032,
+    "expected_ok": true,
+    "writing_ratio": 0.9129107514331162,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0024987690448760986,
+    "iou_low": 0.002170902019739151,
+    "iou_high": 0.0028420046150684354,
+    "iou_ok": true,
+    "expected_diff": 0.006325708512116727,
+    "expected_low": 0.006025307926097119,
+    "expected_high": 0.006623811215250014,
+    "expected_ok": true,
+    "writing_ratio": 0.9102432459112831,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0024994796514511107,
+    "iou_low": 0.002166166654229164,
+    "iou_high": 0.0028534234315156933,
+    "iou_ok": true,
+    "expected_diff": 0.006370880248938241,
+    "expected_low": 0.006068222564158433,
+    "expected_high": 0.006678404180561277,
+    "expected_ok": true,
+    "writing_ratio": 0.9123452317271887,
+    "writing_ok": true
+   }
+  ],
+  "vs_physics_500": [
+   {
+    "seed": 0,
+    "iou_diff": 0.00046047306060791016,
+    "iou_low": 0.00030049924254417417,
+    "iou_high": 0.0006311065375804901,
+    "iou_ok": true,
+    "expected_diff": 0.0019348786327046355,
+    "expected_low": 0.001806461869385997,
+    "expected_high": 0.002063764900675383,
+    "expected_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": 0.0003661118745803833,
+    "iou_low": 0.0002089677006006241,
+    "iou_high": 0.0005147483855485915,
+    "iou_ok": true,
+    "expected_diff": 0.0018165670993039327,
+    "expected_low": 0.0016881742708181955,
+    "expected_high": 0.0019491826814233408,
+    "expected_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": 0.0003668224811553955,
+    "iou_low": 0.00021970528662204744,
+    "iou_high": 0.0005147909760475157,
+    "iou_ok": true,
+    "expected_diff": 0.0018617388361254485,
+    "expected_low": 0.0017298786117690551,
+    "expected_high": 0.001996520171053573,
+    "expected_ok": true
+   }
+  ],
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H5 table C (carried over)",
+  "passes": true,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0022462383145466446,
+    "iou_low": -0.0031924489783705214,
+    "iou_high": -0.001320737712667324,
+    "iou_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0019946101470850407,
+    "iou_low": -0.002965307627455331,
+    "iou_high": -0.0010027501665172169,
+    "iou_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0017046135035343468,
+    "iou_low": -0.002735148336505517,
+    "iou_high": -0.0006962609259062447,
+    "iou_ok": true
+   }
+  ],
+  "writing_below_equal_time_physics": true,
+  "writing_ratio_to_equal_time_physics": [
+   0.9521860410541433,
+   0.9524619280891763,
+   0.9518342237736003
+  ],
+  "planning_seconds": {
+   "full method (table C)": [
+    25.58555166699807
+   ],
+   "route (unet_m)": [
+    1.0461702550092014,
+    1.0457648200099356,
+    1.044757342999219
+   ],
+   "M1 network, own deployment": [
+    0.9051841409964254,
+    0.9044811689964263,
+    0.9041926639911253
+   ],
+   "physics 500": [
+    3.8397391210019123
+   ],
+   "physics, equal time to the route": [
+    1.5471971499937354
+   ],
+   "physics, equal time to M1 own": [
+    1.9368089359923033
+   ],
+   "previous network + 35 steps (as frozen)": [
+    0.3513263290078612
+   ]
+  },
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H5 table C (fresh draw)",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.003580334025900811,
+    "iou_low": -0.0051758280623471365,
+    "iou_high": -0.0022895812359638515,
+    "iou_ok": false
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0035393872298300267,
+    "iou_low": -0.0051252578041749075,
+    "iou_high": -0.0021805020188912752,
+    "iou_ok": false
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0030595745192840695,
+    "iou_low": -0.004663226747652516,
+    "iou_high": -0.0017280496581224736,
+    "iou_ok": true
+   }
+  ],
+  "writing_below_equal_time_physics": true,
+  "writing_ratio_to_equal_time_physics": [
+   0.9525023079295767,
+   0.9524947813800203,
+   0.9510596420692619
+  ],
+  "planning_seconds": {
+   "full method (table C)": [
+    25.57711786800064
+   ],
+   "route (unet_m)": [
+    1.0451356190023944,
+    1.045405964992824,
+    1.0447731629974442
+   ],
+   "M1 network, own deployment": [
+    0.9052082459966186,
+    0.9048202620033408,
+    0.9061649949871935
+   ],
+   "physics 500": [
+    3.8448145639995346
+   ],
+   "physics, equal time to the route": [
+    1.5485052269941662
+   ],
+   "physics, equal time to M1 own": [
+    1.937499255000148
+   ],
+   "previous network + 35 steps (as frozen)": [
+    0.35037271899636835
+   ]
+  },
+  "confirmatory": true
+ },
+ {
+  "hypothesis": "H6 halo 10-17: route non-inferior to the default full method",
+  "passes": false,
+  "seeds": [
+   {
+    "seed": 0,
+    "iou_diff": -0.0015718362992629409,
+    "iou_low": -0.0022179429171956143,
+    "iou_high": -0.0009565439424477518,
+    "iou_ok": false,
+    "expected_diff": -0.0015976909481590547,
+    "expected_low": -0.0017583805033993228,
+    "expected_high": -0.0014499998988296008,
+    "expected_ok": true,
+    "writing_ratio": 1.0221091307348347,
+    "writing_ok": true
+   },
+   {
+    "seed": 1,
+    "iou_diff": -0.0010723387240432203,
+    "iou_low": -0.0016612427294603548,
+    "iou_high": -0.0005070718951174059,
+    "iou_ok": true,
+    "expected_diff": -0.0016039402993982793,
+    "expected_low": -0.0017770146506535976,
+    "expected_high": -0.0014443675030009733,
+    "expected_ok": true,
+    "writing_ratio": 1.021795265801785,
+    "writing_ok": true
+   },
+   {
+    "seed": 2,
+    "iou_diff": -0.0009126238292083144,
+    "iou_low": -0.0014626814212533646,
+    "iou_high": -0.0003625379307777626,
+    "iou_ok": true,
+    "expected_diff": -0.0016266808693806431,
+    "expected_low": -0.0018413926922102636,
+    "expected_high": -0.0014491631170167436,
+    "expected_ok": true,
+    "writing_ratio": 1.0208629188381881,
+    "writing_ok": true
+   }
+  ],
+  "confirmatory": false
+ }
+]

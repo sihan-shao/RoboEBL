@@ -1,0 +1,66 @@
+{
+  "reference": {
+    "iou": 0.9714927673339844,
+    "expected": 0.9113657083241135,
+    "time_us": 304.15671875,
+    "points": 788.453125
+  },
+  "history": [
+    {
+      "round": 0,
+      "loss": 0.10139738023281097,
+      "margin": 0.0006256818967741423,
+      "seconds": 1048.7083133059787,
+      "fixed_iou": 0.962310791015625,
+      "fixed_expected": 0.905408270527186,
+      "fixed_time_us": 311.3779296875,
+      "fixed_points": 844.55078125,
+      "resolve_iou": 0.9708096981048584,
+      "resolve_expected": 0.9099913902208876,
+      "resolve_time_us": 311.7730078125,
+      "resolve_points": 861.9375
+    },
+    {
+      "round": 1,
+      "loss": 0.10400045663118362,
+      "margin": 0.0007046663825683846,
+      "seconds": 1509.8474301449023,
+      "fixed_iou": 0.9612699747085571,
+      "fixed_expected": 0.904660790973976,
+      "fixed_time_us": 310.4709375,
+      "fixed_points": 835.625,
+      "resolve_iou": 0.970975935459137,
+      "resolve_expected": 0.9100703747066818,
+      "resolve_time_us": 310.6730859375,
+      "resolve_points": 850.66796875
+    },
+    {
+      "round": 2,
+      "loss": 0.09775388240814209,
+      "margin": 0.0006456085048840415,
+      "seconds": 2129.383565802942,
+      "fixed_iou": 0.9620640277862549,
+      "fixed_expected": 0.9050870167735005,
+      "fixed_time_us": 310.3542578125,
+      "fixed_points": 833.70703125,
+      "resolve_iou": 0.9709227085113525,
+      "resolve_expected": 0.9100113168289975,
+      "resolve_time_us": 310.27523437499997,
+      "resolve_points": 846.484375
+    },
+    {
+      "round": 3,
+      "loss": 0.09831663966178894,
+      "margin": 0.0006525929430351001,
+      "seconds": 2879.6722525219666,
+      "fixed_iou": 0.9610288143157959,
+      "fixed_expected": 0.9045065469566678,
+      "fixed_time_us": 310.0091796875,
+      "fixed_points": 831.21875,
+      "resolve_iou": 0.9710788726806641,
+      "resolve_expected": 0.9100183012671486,
+      "resolve_time_us": 310.00039062499997,
+      "resolve_points": 843.6171875
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+ {
+  "set": "tuning",
+  "method": "grid start, stopped when converged",
+  "steps": 9.625,
+  "gap_median": 0.00042737380107382705,
+  "gap_max": 0.010454157897356708,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "tuning",
+  "method": "network start, stopped when converged, seed 0",
+  "steps": 2.921875,
+  "gap_median": 0.0007058820208953875,
+  "gap_max": 0.009149386098897594,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   2.5,
+   0.2,
+   3.0,
+   0.3,
+   0.3,
+   0.9,
+   0.4,
+   0.4,
+   0.4
+  ]
+ },
+ {
+  "set": "tuning",
+  "method": "network start without the grid's check, seed 0",
+  "steps": 2.921875,
+  "gap_median": 0.0007058820208953875,
+  "gap_max": 0.009149386098897594,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "tuning",
+  "method": "network start, stopped when converged, seed 1",
+  "steps": 2.890625,
+  "gap_median": 0.0005096198173077937,
+  "gap_max": 0.009214756172980287,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   2.1,
+   0.2,
+   2.9,
+   0.5,
+   0.4,
+   0.7,
+   0.5,
+   0.4,
+   0.4
+  ]
+ },
+ {
+  "set": "tuning",
+  "method": "network start without the grid's check, seed 1",
+  "steps": 2.890625,
+  "gap_median": 0.0005096198173077937,
+  "gap_max": 0.009214756172980287,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "tuning",
+  "method": "network start, stopped when converged, seed 2",
+  "steps": 2.953125,
+  "gap_median": 0.0004553303949705878,
+  "gap_max": 0.0076728328890567354,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   2.4,
+   0.2,
+   2.6,
+   0.4,
+   0.4,
+   0.7,
+   0.4,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "set": "tuning",
+  "method": "network start without the grid's check, seed 2",
+  "steps": 2.953125,
+  "gap_median": 0.0004553303949705878,
+  "gap_max": 0.0076728328890567354,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "development",
+  "method": "grid start, stopped when converged",
+  "steps": 9.604166666666666,
+  "gap_median": 0.0005156028710189275,
+  "gap_max": 0.009984663520981485,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "development",
+  "method": "network start, stopped when converged, seed 0",
+  "steps": 2.8854166666666665,
+  "gap_median": 0.0007181027535807516,
+  "gap_max": 0.009921311889570461,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   1.9,
+   0.2,
+   2.8,
+   0.4,
+   0.5,
+   0.9,
+   0.4,
+   0.4,
+   0.6
+  ]
+ },
+ {
+  "set": "development",
+  "method": "network start without the grid's check, seed 0",
+  "steps": 2.8854166666666665,
+  "gap_median": 0.0007181027535807516,
+  "gap_max": 0.009921311889570461,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "development",
+  "method": "network start, stopped when converged, seed 1",
+  "steps": 2.890625,
+  "gap_median": 0.00045159270285921593,
+  "gap_max": 0.008899455270750423,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   1.9,
+   0.2,
+   2.9,
+   0.4,
+   0.5,
+   0.8,
+   0.4,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "set": "development",
+  "method": "network start without the grid's check, seed 1",
+  "steps": 2.890625,
+  "gap_median": 0.00045159270285921593,
+  "gap_max": 0.008899455270750423,
+  "within_half": 1.0,
+  "better": 0.0
+ },
+ {
+  "set": "development",
+  "method": "network start, stopped when converged, seed 2",
+  "steps": 2.921875,
+  "gap_median": 0.0005118432067092726,
+  "gap_max": 0.010059637828589985,
+  "within_half": 1.0,
+  "better": 0.0,
+  "trusted": 1.0,
+  "proposal_off_in_fine_units": [
+   1.7,
+   0.2,
+   2.7,
+   0.4,
+   0.4,
+   0.8,
+   0.4,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "set": "development",
+  "method": "network start without the grid's check, seed 2",
+  "steps": 2.921875,
+  "gap_median": 0.0005118432067092726,
+  "gap_max": 0.010059637828589985,
+  "within_half": 1.0,
+  "better": 0.0
+ }
+]

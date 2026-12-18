@@ -1,0 +1,6 @@
+route, creeping process                         35.27 ms per layout
+route, steady stand-in                          20.99 ms per layout
+physics at the route's time, creeping process    34.18 ms per layout
+physics 500, creeping process                   77.27 ms per layout
+full method, creeping process                  463.40 ms per layout
+full method, steady stand-in                   344.44 ms per layout

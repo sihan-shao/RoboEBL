@@ -1,0 +1,229 @@
+[
+ {
+  "test": "T1",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new workflow, but each mark read on its own",
+  "bar": 0.0,
+  "claim": "reading the marks of a session together beats reading each alone",
+  "intervals": [
+   [
+    0.010073988325893879,
+    0.00831161170382984,
+    0.011902706012479029
+   ],
+   [
+    0.010432628681883216,
+    0.00870055479608709,
+    0.012220317308383528
+   ],
+   [
+    0.009946527751162648,
+    0.008159033095871565,
+    0.011758247467223554
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T2",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new calibration and alignment, full method",
+  "bar": -0.005,
+  "claim": "the fast route is not inferior to the full method, same calibration and alignment",
+  "intervals": [
+   [
+    -0.002520060248207301,
+    -0.0031021293671801686,
+    -0.0019838252919726074
+   ],
+   [
+    -0.0027657849481329323,
+    -0.0034934079059166833,
+    -0.0020744205085793514
+   ],
+   [
+    -0.0025140245561487973,
+    -0.0032075975480256604,
+    -0.0018495691969292241
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T3",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "first-phase workflow: grid calibration, a mark solved and read per layout, full method",
+  "bar": -0.005,
+  "claim": "the new workflow is not inferior to the first phase's",
+  "intervals": [
+   [
+    0.008302776620257645,
+    0.006335254781588446,
+    0.010273651109891943
+   ],
+   [
+    0.008051808492746204,
+    0.0059681351337349045,
+    0.010129412478418089
+   ],
+   [
+    0.008308930834755302,
+    0.006177454190910794,
+    0.010449241778405848
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T4",
+  "moves": "walk",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new workflow, but each mark read on its own",
+  "bar": 0.0,
+  "claim": "if the sample keeps walking, reading together still helps",
+  "intervals": [
+   [
+    0.007111451390665024,
+    0.005909463465213776,
+    0.008334897673048545
+   ],
+   [
+    0.007166636583860964,
+    0.006021577069768682,
+    0.00834490625478793
+   ],
+   [
+    0.007198270561639219,
+    0.006023659278871492,
+    0.008402014754828995
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T5",
+  "moves": "independent",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new workflow, but each mark read on its own",
+  "bar": -0.002,
+  "claim": "if the sample jumps anew before every layout, reading together does not hurt",
+  "intervals": [
+   [
+    -0.00033717830665409566,
+    -0.0006322615774115548,
+    -4.5634234556928355e-05
+   ],
+   [
+    -9.001597063615919e-05,
+    -0.00042886480892775577,
+    0.00023358238366199654
+   ],
+   [
+    -8.781702490523458e-05,
+    -0.0003799832865479402,
+    0.00019018027844140307
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T6",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new workflow, but the grid's calibration",
+  "bar": -0.002,
+  "claim": "starting the calibration from the network's proposal loses nothing",
+  "intervals": [
+   [
+    8.014511549845338e-05,
+    6.6120666451752196e-06,
+    0.000157291900832206
+   ],
+   [
+    1.2672226876020432e-05,
+    -8.492551918607204e-05,
+    0.00011490327073261143
+   ],
+   [
+    5.222414620220661e-06,
+    -7.62113495147787e-05,
+    8.509384788339957e-05
+   ]
+  ],
+  "passed": true,
+  "counts": true,
+  "within": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "steps_network": [
+   2.921875,
+   2.96875,
+   2.984375
+  ],
+  "steps_grid": 9.375
+ },
+ {
+  "test": "T7",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "new calibration and alignment, physics at the route's time",
+  "bar": 0.0,
+  "claim": "the planner network adds to physics at equal time",
+  "intervals": [
+   [
+    0.0036661419784650207,
+    0.0023747876167180947,
+    0.00489352002274245
+   ],
+   [
+    0.003442030190490186,
+    0.0021666730608558282,
+    0.004636826242203824
+   ],
+   [
+    0.0037291927146725357,
+    0.002459840700903442,
+    0.00492932321736589
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ },
+ {
+  "test": "T8",
+  "moves": "jump",
+  "arm": "new workflow: network calibration, marks of a session read together, fast route",
+  "reference": "first-phase workflow: grid calibration, a mark solved and read per layout, full method",
+  "bar": 0.0,
+  "claim": "the new workflow prints better than the first phase's",
+  "intervals": [
+   [
+    0.008302776620257645,
+    0.006335254781588446,
+    0.010273651109891943
+   ],
+   [
+    0.008051808492746204,
+    0.0059681351337349045,
+    0.010129412478418089
+   ],
+   [
+    0.008308930834755302,
+    0.006177454190910794,
+    0.010449241778405848
+   ]
+  ],
+  "passed": true,
+  "counts": true
+ }
+]

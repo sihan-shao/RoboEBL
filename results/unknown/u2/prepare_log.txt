@@ -1,0 +1,6 @@
+jump         marks solved for every layout (first phase)    each mark on its own: drift error 0.188 px; no mark 0.546 px
+jump         marks one template per session                 each mark on its own: drift error 0.186 px; no mark 0.546 px
+walk         marks solved for every layout (first phase)    each mark on its own: drift error 0.193 px; no mark 0.667 px
+walk         marks one template per session                 each mark on its own: drift error 0.194 px; no mark 0.667 px
+independent  marks solved for every layout (first phase)    each mark on its own: drift error 0.185 px; no mark 0.502 px
+independent  marks one template per session                 each mark on its own: drift error 0.186 px; no mark 0.502 px

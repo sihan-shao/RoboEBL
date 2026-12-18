@@ -1,0 +1,9 @@
+2026-12-17 02:30:10  gate2: 1000 layouts scored, 250 clusters; set hash a6b56054572fd80a; share that continues [0.505, 0.495, 0.495]; adaptive doses differ from their two exits by at most 0.0e+00 (0.00% of layouts by more than 1e-4)
+2026-12-17 02:30:10  G1 gate set: adaptive route non-inferior to the default full method: PASSES
+2026-12-17 02:30:10  G2 gate set: at least 3.0x faster than physics 500 on one CPU thread and in GPU batches, every seed and timing block: PASSES
+2026-12-17 02:30:20  fresh glyphs: 500 layouts scored, 381 clusters; set hash 86966b2bb34ea9d2; share that continues [0.204, 0.208, 0.21]; adaptive doses differ from their two exits by at most 0.0e+00 (0.00% of layouts by more than 1e-4)
+2026-12-17 02:30:21  G3 glyphs: adaptive route against physics 500: PASSES
+2026-12-17 02:30:27  fresh regimes: 500 layouts scored, 411 clusters; set hash a35e782bd91e470f; share that continues [0.194, 0.276, 0.246]; adaptive doses differ from their two exits by at most 0.0e+00 (0.00% of layouts by more than 1e-4)
+2026-12-17 02:30:28  G3 regimes: adaptive route against physics 500: PASSES
+2026-12-17 02:30:34  fresh crosses: 500 layouts scored, 500 clusters; set hash 47f461c612f73867; share that continues [0.984, 0.984, 0.984]; adaptive doses differ from their two exits by at most 0.0e+00 (0.00% of layouts by more than 1e-4)
+2026-12-17 02:30:36  done

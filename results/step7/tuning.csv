@@ -1,0 +1,32 @@
+method,margin,ratio,IoU
+No calibration,0.1,1,0.4698607623577118
+No calibration,0.1,4,0.4808739125728607
+No calibration,0.1,8,0.4840376377105713
+No calibration,0.2,1,0.49359574913978577
+No calibration,0.2,4,0.5168411135673523
+No calibration,0.2,8,0.5228493809700012
+No calibration,0.3,1,0.503918468952179
+No calibration,0.3,4,0.5361130833625793
+No calibration,0.3,8,0.5420466661453247
+No calibration,0.5,1,0.5116362571716309
+No calibration,0.5,4,0.5536975860595703
+No calibration,0.5,8,0.5539248585700989
+No calibration,0.8,1,0.5040637850761414
+No calibration,0.8,4,0.5570539236068726
+No calibration,0.8,8,0.5495299696922302
+Drift corrected only,0.1,1,0.6141033172607422
+Drift corrected only,0.1,4,0.6233741641044617
+Drift corrected only,0.1,8,0.6244922876358032
+Drift corrected only,0.2,1,0.6483306884765625
+Drift corrected only,0.2,4,0.6719720959663391
+Drift corrected only,0.2,8,0.6757751703262329
+Drift corrected only,0.3,1,0.6597303748130798
+Drift corrected only,0.3,4,0.6911577582359314
+Drift corrected only,0.3,8,0.6922819018363953
+Drift corrected only,0.5,1,0.6628293395042419
+Drift corrected only,0.5,4,0.6984023451805115
+Drift corrected only,0.5,8,0.6855403184890747
+Drift corrected only,0.8,1,0.6399025917053223
+Drift corrected only,0.8,4,0.6828730702400208
+Drift corrected only,0.8,8,0.6499839425086975
+Full RoboEBL,,,0.7688421607017517

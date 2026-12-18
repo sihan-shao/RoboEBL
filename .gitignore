@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments (pyproject.toml, uv.lock and .python-version are meant to be committed)
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors, OS and local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+.codegraph/
+.claude/settings.local.json
+
+# Logs
+*.log
+
+# Local only
+/slides/
+/reference/
+/TwinLitho_Challenge.md
+/worktrees/
+/artifacts/
+/tests/
+/docs/
+
+# Rehearsals and smoke runs of the fast-planning scripts (the scripts rebuild them)
+/results/next/m7_smoke/
+/results/figs/next_m7_smoke/
+/results/next/m7/gate_rehearsal/
+/results/figs/next_m7/rehearsal_*
+/results/unknown/*/prepared_*.pt
+/results/unknown/*/calibrated.pt
+/results/unknown/u6/smoke/
+
+# Development results of steps 1 to 6 and figures the README does not use: kept locally, rebuilt by the scripts in experiments/
+/results/step0/
+/results/step1/
+/results/step2/
+/results/step3/
+/results/step5/
+/results/step6/
+/results/figs/step1/
+/results/figs/step3/
+/results/figs/step5/
+/results/figs/step6/
+/results/figs/unknown_u1/
+/results/figs/unknown_u2/
+/results/figs/unknown_u3/

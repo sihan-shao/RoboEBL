@@ -1,0 +1,22 @@
+processes 64, layouts per process 20 (4 crosses)
+calibration: fitted against true (the fit keeps the halo at its nominal width)
+  gain         mean abs error 0.0235  bias +0.0051  correlation +0.951  true range 0.851 to 1.150
+  core         mean abs error 0.0678  bias +0.0437  correlation +0.913  true range 0.859 to 1.373
+  halo         mean abs error 1.8760  bias -0.6891  correlation +nan  true range 10.049 to 16.565
+  fraction     mean abs error 0.0490  bias +0.0247  correlation +0.503  true range 0.131 to 0.247
+  dx           mean abs error 0.0354  bias -0.0028  correlation +0.999  true range 0.145 to 3.767
+  dy           mean abs error 0.0385  bias -0.0071  correlation +0.999  true range -2.961 to 0.992
+  noise        mean abs error 0.0052  bias +0.0013  correlation +0.959  true range 0.021 to 0.098
+  astigmatism  mean abs error 0.0066  bias -0.0015  correlation +0.995  true range -0.142 to 0.146
+  creep_x      mean abs error 0.0586  bias +0.0137  correlation +0.996  true range -1.466 to 1.432
+  creep_y      mean abs error 0.0590  bias +0.0113  correlation +0.995  true range -1.441 to 1.476
+jump after calibration: mean size 0.546 px, largest 0.999
+R0  calibrated (table C's procedure)                               0.7688  by noise thirds 0.798 0.770 0.736  official 0.803 crosses 0.632  writing 308 us
+R1  calibrated + alignment mark (scored away from the mark)        0.8479  by noise thirds 0.894 0.862 0.783  official 0.885 crosses 0.698  writing 308 us
+    the mark leaves a drift error of 0.192 px on average (median 0.164, 90th percentile 0.365)
+R2  calibrated, told the jump after calibration                    0.8626  by noise thirds 0.908 0.876 0.798  official 0.901 crosses 0.709  writing 308 us
+R2n calibrated, told the jump and the true noise                   0.8616  by noise thirds 0.905 0.876 0.798  official 0.900 crosses 0.706  writing 307 us
+R3  true parameters of the model family, true noise                0.8236  by noise thirds 0.841 0.845 0.780  official 0.868 crosses 0.647  writing 298 us
+R4  as R3, in a world without the effects outside the model        0.8991  by noise thirds 0.945 0.906 0.841  official 0.929 crosses 0.779  writing 298 us
+R6  the simpler world, calibrated from its own print, told the jump 0.8959  by noise thirds 0.942 0.902 0.839  official 0.927 crosses 0.773  writing 297 us
+R6b the simpler world, calibrated from its own print, jump unknown 0.7874  by noise thirds 0.814 0.783 0.763  official 0.816 crosses 0.672  writing 297 us

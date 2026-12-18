@@ -1,0 +1,482 @@
+{
+ "route": {
+  "budget": 125,
+  "rounds": 2,
+  "steps": 57,
+  "final": 10,
+  "penalty": 0.0015,
+  "start": "soft",
+  "weights": "soft",
+  "threshold": 0.0,
+  "rate": 0.05
+ },
+ "networks": [
+  "checkpoints/next/m2_unet_m_gh_s0.pt",
+  "checkpoints/next/m2_unet_m_gh_s1.pt",
+  "checkpoints/next/m2_unet_m_gh_s2.pt"
+ ],
+ "rule": {
+  "signal": "mix",
+  "rule": {
+   "weights": [
+    -0.002040090274087236,
+    -0.0008897201769760359,
+    0.003959762445153357,
+    0.00012832290789337292,
+    3.5722499456460966e-05,
+    0.00039563945461363416
+   ],
+   "mean": [
+    -6.7909786894181945,
+    -0.7787977830656406,
+    -2.6505719571208797,
+    -3.0518129680637,
+    -1.324670320888798,
+    -0.7706166671458259
+   ],
+   "scale": [
+    2.2428150847232406,
+    1.1266076000999707,
+    1.2760540666030533,
+    0.6212104827632422,
+    0.5182887253026202,
+    0.5863816502462226
+   ],
+   "bias": 0.0017650511722358878,
+   "threshold": 0.0009930823597032307
+  },
+  "development": {
+   "margin": 0.0005117059139831071,
+   "slack": 0.00033169316660762015,
+   "share": {
+    "seen": 0.5286624203821656,
+    "crosses": 0.9899999999999999,
+    "dev_regimes": 0.6146666666666666
+   }
+  },
+  "frozen_route": {
+   "margin": 0.000526964308753325,
+   "slack": 0.00033872964102513257
+  }
+ },
+ "default": {
+  "rounds": 5,
+  "steps": 600,
+  "final": 200,
+  "penalty": 0.0003,
+  "start": "plain",
+  "rate": 0.03,
+  "budget": 3200
+ },
+ "physics_500": {
+  "budget": 500,
+  "rounds": 2,
+  "steps": 237,
+  "final": 25,
+  "penalty": 0.0015,
+  "start": "shifted",
+  "rate": 0.03
+ },
+ "physics_450": {
+  "budget": 450,
+  "rounds": 2,
+  "steps": 212,
+  "final": 25,
+  "penalty": 0.002,
+  "start": "plain",
+  "rate": 0.03
+ },
+ "physics_400": {
+  "budget": 400,
+  "rounds": 2,
+  "steps": 195,
+  "final": 10,
+  "penalty": 0.002,
+  "start": "plain",
+  "rate": 0.05
+ },
+ "route_100": {
+  "budget": 100,
+  "rounds": 1,
+  "steps": 85,
+  "final": 15,
+  "penalty": 0.002,
+  "start": "soft",
+  "weights": "soft",
+  "threshold": 0.0,
+  "rate": 0.03
+ },
+ "equal_time_m6": {
+  "budget": 200,
+  "rounds": 1,
+  "steps": 190,
+  "final": 10,
+  "penalty": 0.003,
+  "start": "shifted",
+  "rate": 0.03
+ },
+ "sets": {
+  "gate": "gate2 (seeds 8000-8249)",
+  "fresh": {
+   "glyphs": 33,
+   "regimes": 34
+  },
+  "crosses_descriptive": 51
+ },
+ "hypotheses": [
+  "G1 gate set: non-inferior to the default",
+  "G2 gate set: 3.0x faster than physics 500 on CPU and in GPU batches",
+  "G3 glyphs",
+  "G3 regimes"
+ ],
+ "speed": {
+  "required": 3.0,
+  "blocks": [
+   {
+    "cpu": {
+     "adaptive route": 29.884099650689677,
+     "adaptive, every layout exits after round 1": 24.017103984624555,
+     "adaptive, every layout runs both rounds": 35.04470610619137,
+     "frozen route": 34.27165525667988,
+     "route 100 (fixed steps, M6 rung)": 30.027461931240396,
+     "physics 500": 99.23129765024896,
+     "physics 450": 89.24896024695954,
+     "physics 400": 78.51132999053334,
+     "default full method": 630.5294778746884
+    },
+    "batch": {
+     "adaptive route": 0.2928537826193178,
+     "adaptive, every layout exits after round 1": 0.18758012597572815,
+     "adaptive, every layout runs both rounds": 0.3167869994143757,
+     "frozen route": 0.30639473183668997,
+     "route 100 (fixed steps, M6 rung)": 0.2547512681729813,
+     "physics 500": 1.085075236133548,
+     "physics 450": 0.9764912335867848,
+     "physics 400": 0.8646157767572049,
+     "default full method": 6.925550904298916,
+     "adaptive, 32 of 256 continue": 0.24487465507831985,
+     "adaptive, 64 of 256 continue": 0.2453126175765874,
+     "adaptive, 96 of 256 continue": 0.24594581425958495,
+     "adaptive, 128 of 256 continue": 0.2758493439529275,
+     "adaptive, 160 of 256 continue": 0.2780095443426944,
+     "adaptive, 192 of 256 continue": 0.27996160117425006,
+     "adaptive, 224 of 256 continue": 0.3098172675748856
+    }
+   },
+   {
+    "cpu": {
+     "adaptive route": 29.90196939067573,
+     "adaptive, every layout exits after round 1": 24.038043638029194,
+     "adaptive, every layout runs both rounds": 35.09231147554601,
+     "frozen route": 34.30711669739139,
+     "route 100 (fixed steps, M6 rung)": 30.046774468746662,
+     "physics 500": 99.32924841236854,
+     "physics 450": 89.47566041620121,
+     "physics 400": 78.70596794082303,
+     "default full method": 632.0247410688353
+    },
+    "batch": {
+     "adaptive route": 0.2926414140659972,
+     "adaptive, every layout exits after round 1": 0.18770806796908346,
+     "adaptive, every layout runs both rounds": 0.3116488091819747,
+     "frozen route": 0.3062408677720896,
+     "route 100 (fixed steps, M6 rung)": 0.2547993773447388,
+     "physics 500": 1.085913660750748,
+     "physics 450": 1.0318758076181211,
+     "physics 400": 0.8649140218807361,
+     "default full method": 6.922779858001604,
+     "adaptive, 32 of 256 continue": 0.24471310019862358,
+     "adaptive, 64 of 256 continue": 0.2451262541029564,
+     "adaptive, 96 of 256 continue": 0.24559165780999592,
+     "adaptive, 128 of 256 continue": 0.2757679263680757,
+     "adaptive, 160 of 256 continue": 0.27769625664575415,
+     "adaptive, 192 of 256 continue": 0.28002805136679854,
+     "adaptive, 224 of 256 continue": 0.30974348105132776
+    }
+   },
+   {
+    "cpu": {
+     "adaptive route": 29.90429039095943,
+     "adaptive, every layout exits after round 1": 24.052671590061436,
+     "adaptive, every layout runs both rounds": 35.075566678369796,
+     "frozen route": 34.31548747798843,
+     "route 100 (fixed steps, M6 rung)": 30.067552296122813,
+     "physics 500": 99.45825874979164,
+     "physics 450": 89.5141115372553,
+     "physics 400": 78.79721566632725,
+     "default full method": 632.449917728627
+    },
+    "batch": {
+     "adaptive route": 0.2927504755831478,
+     "adaptive, every layout exits after round 1": 0.1876542132833947,
+     "adaptive, every layout runs both rounds": 0.31147371718702743,
+     "frozen route": 0.3061767904370072,
+     "route 100 (fixed steps, M6 rung)": 0.25485557167712614,
+     "physics 500": 1.0856778570314418,
+     "physics 450": 0.9758693533200358,
+     "physics 400": 0.8647873238288639,
+     "default full method": 6.921644598037346,
+     "adaptive, 32 of 256 continue": 0.24487764785021682,
+     "adaptive, 64 of 256 continue": 0.2451879546924829,
+     "adaptive, 96 of 256 continue": 0.24562233907090558,
+     "adaptive, 128 of 256 continue": 0.27591478847455164,
+     "adaptive, 160 of 256 continue": 0.277799837499515,
+     "adaptive, 192 of 256 continue": 0.28013962030968287,
+     "adaptive, 224 of 256 continue": 0.3098147380825367
+    }
+   }
+  ],
+  "measured_on": {
+   "cpu, one thread, one layout": {
+    "condition": "cpu, one thread, one layout",
+    "host": "tg091",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     32
+    ],
+    "limit": 0,
+    "threads": 1,
+    "continue_per_timing_set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "layouts_per_set": 1,
+    "gpu": null,
+    "load_average_after": [
+     "7.09",
+     "6.96",
+     "6.68"
+    ]
+   },
+   "gpu, one layout": {
+    "condition": "gpu, one layout",
+    "host": "tg091",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     48
+    ],
+    "limit": 0,
+    "threads": 1,
+    "continue_per_timing_set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "layouts_per_set": 1,
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "load_average_after": [
+     "5.99",
+     "6.36",
+     "6.49"
+    ]
+   },
+   "gpu, batches of 256": {
+    "condition": "gpu, batches of 256",
+    "host": "tg091",
+    "cpu": "AMD EPYC 7662 64-Core Processor",
+    "pinned_to": [
+     48
+    ],
+    "limit": 0,
+    "threads": 1,
+    "continue_per_timing_set": [
+     128,
+     101,
+     210,
+     222
+    ],
+    "layouts_per_set": 256,
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "load_average_after": [
+     "5.92",
+     "6.52",
+     "6.59"
+    ]
+   }
+  },
+  "acceptance": {
+   "cpu, one thread, one layout": {
+    "full_protocol": true,
+    "priced_adaptive_ms": 29.898241881380727,
+    "measured_adaptive_ms": 29.896786477441612,
+    "pricing_error": 4.8680949044976884e-05,
+    "physics_500_over_frozen_by_block": [
+     2.895433468475609,
+     2.895295727953764,
+     2.898348998060682
+    ],
+    "block_spread": 0.0006867651147912657,
+    "share_on_timing_sets": 0.53125,
+    "accepted": true
+   },
+   "gpu, one layout": {
+    "full_protocol": true,
+    "priced_adaptive_ms": 29.848316593082792,
+    "measured_adaptive_ms": 29.833004447618805,
+    "pricing_error": 0.0005132619307879338,
+    "physics_500_over_frozen_by_block": [
+     3.5301401344021492,
+     3.5285777881687688,
+     3.5266983787623776
+    ],
+    "block_spread": 0.0005022057121766288,
+    "share_on_timing_sets": 0.53125,
+    "accepted": true
+   },
+   "gpu, batches of 256": {
+    "full_protocol": true,
+    "priced_adaptive_ms": 0.2928179242507175,
+    "measured_adaptive_ms": 0.29274855742282097,
+    "pricing_error": 0.00023695019544156537,
+    "physics_500_over_frozen_by_block": [
+     3.541429154571427,
+     3.545946263314882,
+     3.5459182111153824
+    ],
+    "block_spread": 0.000846807006832706,
+    "share_on_timing_sets": 0.6455078125,
+    "accepted": true
+   }
+  },
+  "predicted": {
+   "share": 0.5586624203821656,
+   "cpu": 3.289310640761427,
+   "batch": 3.9071922294653643
+  },
+  "predicted_as_g2": {
+   "share": 0.5586624203821656,
+   "cpu_speed_up": 3.2871562828668366,
+   "batch_speed_up": 3.9032947225938677
+  }
+ },
+ "checkpoints": {
+  "checkpoints/next/m2_unet_m_gh_s0.pt": "46b8a68f78ef78c2d1bf782040db5351dd957567bc650026e6d03b3727589241",
+  "checkpoints/next/m2_unet_m_gh_s1.pt": "182dffb97b5335ed013cf87f62f6e3c389675a970a2d88ae7515b9eafb7ac164",
+  "checkpoints/next/m2_unet_m_gh_s2.pt": "799922a1250bec9ec477d2fba3ec114dfc4e476b7253fb526dc6d7e0f39bd86d"
+ },
+ "development_scores_sha256": "068138ec73967b604cf47c82834690377125d5f96d8885681998f78be8d41d12",
+ "git_commit": "9ca00fb7df49ae2653c2e2ed2de5de07a5429e00"
+}

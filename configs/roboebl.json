@@ -1,0 +1,136 @@
+{
+  "commit": "d8bcc2f3d61d48b560a150ea4b2394e4c7caaea7",
+  "official": {
+    "comparisons": [
+      [
+        "RoboEBL solver",
+        "Physics 35, rescaled"
+      ]
+    ],
+    "metric": "IoU",
+    "solver": {
+      "loss": "Squared hinge",
+      "scale": 0.05,
+      "ratio": 1,
+      "step_factor": 4,
+      "accelerate": true,
+      "steps": 35
+    }
+  },
+  "twin": {
+    "comparisons": {
+      "Slow instrument": [
+        "RoboEBL",
+        "Checkerboard, fitted to the instrument",
+        "executed_IoU"
+      ],
+      "Fast instrument": [
+        "RoboEBL",
+        "Converged dose with dose penalty",
+        "time_us"
+      ]
+    },
+    "seeds": [
+      4000,
+      1004003,
+      2004006,
+      3004009,
+      4004012,
+      5004015,
+      6004018,
+      7004021,
+      8004024,
+      9004027,
+      10004030,
+      11004033,
+      12004036,
+      13004039,
+      14004042,
+      15004045,
+      16004048,
+      17004051,
+      18004054,
+      19004057,
+      20004060,
+      21004063,
+      22004066,
+      23004069,
+      24004072,
+      25004075,
+      26004078,
+      27004081,
+      28004084,
+      29004087,
+      30004090,
+      31004093,
+      32004096,
+      33004099,
+      34004102,
+      35004105,
+      36004108,
+      37004111,
+      38004114,
+      39004117,
+      40004120,
+      41004123,
+      42004126,
+      43004129,
+      44004132,
+      45004135,
+      46004138,
+      47004141,
+      48004144,
+      49004147,
+      50004150,
+      51004153,
+      52004156,
+      53004159,
+      54004162,
+      55004165,
+      56004168,
+      57004171,
+      58004174,
+      59004177,
+      60004180,
+      61004183,
+      62004186,
+      63004189
+    ],
+    "noise": 0.02
+  },
+  "unknown": {
+    "comparisons": [
+      [
+        "Full RoboEBL",
+        "Drift corrected only"
+      ],
+      [
+        "Full RoboEBL + mark",
+        "Drift corrected only + mark"
+      ]
+    ],
+    "metric": "IoU",
+    "processes": 64,
+    "process_seed": 4000,
+    "layout_seeds": [
+      4000,
+      4256
+    ],
+    "baseline_margins": {
+      "No calibration": [
+        0.8,
+        4
+      ],
+      "Drift corrected only": [
+        0.5,
+        4
+      ]
+    }
+  },
+  "files": {
+    "configs/calibration_pattern.npy": "da2d98c7e25ad31587770358081bd45de9e9586f9ce2532bdbb9d108defa9cb6",
+    "configs/calibration_pattern_slow.npy": "5162446201d554d35bf3bbd0fa1b045fd280d0c24d2d86a8fea6d3dbc64d34b9",
+    "checkpoints/best_print.pt": "152c4b21041956e8c23dfe2ba8a5e510cbade3628bddc5e1ebadce9c6566a897",
+    "checkpoints/writable.pt": "82e20feb4bbab37e834bb4f8348d5d0542f38081ef33a36af4937696b075fb8b"
+  }
+}

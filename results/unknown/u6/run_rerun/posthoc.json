@@ -1,0 +1,211 @@
+{
+ "stage": "run_rerun",
+ "hardware": "NVIDIA GeForce RTX 5060",
+ "sessions": [
+  47
+ ],
+ "fits": {
+  "47": {
+   "the grid's start": {
+    "negative_log_posterior": 4647.831283660875,
+    "steps": 0,
+    "trusted": null,
+    "a_full_step_would_still_gain": 89246.81872445106,
+    "gain": 1.05,
+    "core": 0.8525,
+    "fraction": 0.18000000000000002,
+    "dx": 4.0,
+    "dy": -3.0,
+    "noise": 0.05000000000000001,
+    "astigmatism": 0.0,
+    "creep_x": 0.0,
+    "creep_y": 0.0
+   },
+   "from the grid, 30 steps (first phase, as in the run)": {
+    "negative_log_posterior": 1268.9135493494355,
+    "steps": 30,
+    "trusted": null,
+    "a_full_step_would_still_gain": 63.46689452617704,
+    "gain": 1.5428711587217292,
+    "core": 0.3402586573435296,
+    "fraction": 0.4766266979601334,
+    "dx": 3.500264832915724,
+    "dy": -2.640463393483398,
+    "noise": 0.296940927816849,
+    "astigmatism": -1.0770839402647028,
+    "creep_x": 0.0031083063721732062,
+    "creep_y": 0.11424035594018184
+   },
+   "from the grid, stopped when converged (as in the run)": {
+    "negative_log_posterior": 1268.9135493494355,
+    "steps": 30,
+    "trusted": null,
+    "a_full_step_would_still_gain": 63.46689452617704,
+    "gain": 1.5428711587217292,
+    "core": 0.3402586573435296,
+    "fraction": 0.4766266979601334,
+    "dx": 3.500264832915724,
+    "dy": -2.640463393483398,
+    "noise": 0.296940927816849,
+    "astigmatism": -1.0770839402647028,
+    "creep_x": 0.0031083063721732062,
+    "creep_y": 0.11424035594018184
+   },
+   "from the grid, astigmatism kept inside (-1, 1)": {
+    "negative_log_posterior": 341.28350124187784,
+    "steps": 30,
+    "trusted": null,
+    "a_full_step_would_still_gain": 3.2612470700933187e-16,
+    "gain": 1.0857276263548628,
+    "core": 0.8709993406543722,
+    "fraction": 0.21401864151454086,
+    "dx": 3.5327865842144344,
+    "dy": -2.8887598704909787,
+    "noise": 0.04159567054488054,
+    "astigmatism": -0.15543461711496018,
+    "creep_x": 0.3618611797682187,
+    "creep_y": 0.5735306602125191
+   },
+   "network seed 0: its proposal": {
+    "negative_log_posterior": 414.24088946738937,
+    "steps": 0,
+    "trusted": null,
+    "a_full_step_would_still_gain": 130.01830332448498,
+    "gain": 1.0570664897068103,
+    "core": 0.8769923343714896,
+    "fraction": 0.18221800408027908,
+    "dx": 3.5825767517089844,
+    "dy": -2.8810882568359375,
+    "noise": 0.032108380431200324,
+    "astigmatism": -0.14553749561309814,
+    "creep_x": 0.30803269147872925,
+    "creep_y": 0.5349100828170776
+   },
+   "network seed 0: the fit from it": {
+    "negative_log_posterior": 341.28358599464025,
+    "steps": 4,
+    "trusted": true,
+    "a_full_step_would_still_gain": 7.643885320791306e-05,
+    "gain": 1.0857210208891581,
+    "core": 0.8710358270140819,
+    "fraction": 0.21401586108425227,
+    "dx": 3.532794572043902,
+    "dy": -2.8887618184705,
+    "noise": 0.04161053956279674,
+    "astigmatism": -0.15539806627791722,
+    "creep_x": 0.3618327798763874,
+    "creep_y": 0.5735566763494008
+   },
+   "network seed 1: its proposal": {
+    "negative_log_posterior": 436.5908288280579,
+    "steps": 0,
+    "trusted": null,
+    "a_full_step_would_still_gain": 191.7560988108021,
+    "gain": 1.0515359774686919,
+    "core": 0.8894316252811281,
+    "fraction": 0.17382327398115702,
+    "dx": 3.5721752643585205,
+    "dy": -2.8868751525878906,
+    "noise": 0.028594582231930562,
+    "astigmatism": -0.1440923511981964,
+    "creep_x": 0.3019811511039734,
+    "creep_y": 0.5512299537658691
+   },
+   "network seed 1: the fit from it": {
+    "negative_log_posterior": 341.28572735727744,
+    "steps": 4,
+    "trusted": true,
+    "a_full_step_would_still_gain": 0.0021574446838799975,
+    "gain": 1.0857211563032145,
+    "core": 0.8710704839363264,
+    "fraction": 0.21403290547863182,
+    "dx": 3.5327723841771985,
+    "dy": -2.888738032593238,
+    "noise": 0.04172364358229092,
+    "astigmatism": -0.1553667683694276,
+    "creep_x": 0.36184500001310876,
+    "creep_y": 0.5735791454434015
+   },
+   "network seed 2: its proposal": {
+    "negative_log_posterior": 461.3384095304258,
+    "steps": 0,
+    "trusted": null,
+    "a_full_step_would_still_gain": 261.7924863433239,
+    "gain": 1.049780099900628,
+    "core": 0.8957741208768801,
+    "fraction": 0.17363156225183254,
+    "dx": 3.5728671550750732,
+    "dy": -2.8685412406921387,
+    "noise": 0.02726057507678332,
+    "astigmatism": -0.1382605880498886,
+    "creep_x": 0.2958012819290161,
+    "creep_y": 0.5401778817176819
+   },
+   "network seed 2: the fit from it": {
+    "negative_log_posterior": 341.28353451373704,
+    "steps": 5,
+    "trusted": true,
+    "a_full_step_would_still_gain": 3.043641810242937e-05,
+    "gain": 1.0857248620881177,
+    "core": 0.8710206300741499,
+    "fraction": 0.21401997333215975,
+    "dx": 3.5327888554190157,
+    "dy": -2.8887593621511996,
+    "noise": 0.04160591362360375,
+    "astigmatism": -0.15541385421976406,
+    "creep_x": 0.36184717725673016,
+    "creep_y": 0.5735465739421091
+   }
+  }
+ },
+ "first_phase_drift_error_without_them": {
+  "jump": 0.19350507303691394,
+  "walk": 0.20426598021117381,
+  "independent": 0.19314364256687871
+ },
+ "first_phase_on_the_lost_sessions": {
+  "47": {
+   "with_the_unconverged_fit_in_its_equivalent_form": {
+    "core": 0.36648717522621155,
+    "astigmatism": -0.9284327030181885,
+    "finite": true,
+    "iou": 0.5941905379295349,
+    "drift_error": 0.3054103452360075
+   },
+   "with_the_bounded_fit": {
+    "core": 0.8709993362426758,
+    "astigmatism": -0.15543462336063385,
+    "finite": true,
+    "iou": 0.9383350610733032,
+    "drift_error": 0.20675003645893236
+   },
+   "in_the_run": {
+    "first phase": 0.0,
+    "without networks": 0.0,
+    "new but grid calibration": 0.0,
+    "new": 0.9772623777389526,
+    "new but full method": 0.9772320985794067
+   },
+   "new_in_the_run": 0.9765017628669739
+  }
+ },
+ "truths": {
+  "47": {
+   "gain": 1.1130950710173504,
+   "core": 0.8845924606026325,
+   "fraction": 0.1823996150185444,
+   "dx": 3.5369035728232303,
+   "dy": -2.9001054721392827,
+   "noise": 0.03812598017797467,
+   "astigmatism": -0.14991096808840904,
+   "creep": [
+    0.3449583206745084,
+    0.5557627507554246
+   ],
+   "halo": 16.937632445230967,
+   "shape": 1.6290798375531106,
+   "tail": 0.08383411787816292,
+   "noise_length": 3.0
+  }
+ }
+}

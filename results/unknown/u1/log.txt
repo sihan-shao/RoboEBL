@@ -1,0 +1,31 @@
+no mark              full method                                                            IoU 0.7688  writing 308 us
+no mark              physics 500                                                            IoU 0.7672  writing 315 us
+no mark              physics at the route's time                                            IoU 0.7656  writing 332 us
+no mark              route, inputs: steady drift, no astigmatism (as in the M6 test), seed 0 IoU 0.7661  writing 317 us
+no mark              route, inputs: creep, seed 0                                           IoU 0.7669  writing 315 us
+no mark              route, inputs: creep and astigmatism, seed 0                           IoU 0.7672  writing 315 us
+no mark              adaptive route, seed 0                                                 IoU 0.7674  writing 316 us
+no mark              route, inputs: steady drift, no astigmatism (as in the M6 test), seed 1 IoU 0.7659  writing 317 us
+no mark              route, inputs: creep, seed 1                                           IoU 0.7667  writing 315 us
+no mark              route, inputs: creep and astigmatism, seed 1                           IoU 0.7670  writing 315 us
+no mark              adaptive route, seed 1                                                 IoU 0.7671  writing 316 us
+no mark              route, inputs: steady drift, no astigmatism (as in the M6 test), seed 2 IoU 0.7662  writing 316 us
+no mark              route, inputs: creep, seed 2                                           IoU 0.7670  writing 315 us
+no mark              route, inputs: creep and astigmatism, seed 2                           IoU 0.7672  writing 315 us
+no mark              adaptive route, seed 2                                                 IoU 0.7674  writing 316 us
+no mark              full method (reference code)                                           IoU 0.7688  writing 308 us
+told the late jump   full method                                                            IoU 0.8626  writing 308 us
+told the late jump   physics 500                                                            IoU 0.8598  writing 315 us
+told the late jump   physics at the route's time                                            IoU 0.8552  writing 332 us
+told the late jump   route, inputs: steady drift, no astigmatism (as in the M6 test), seed 0 IoU 0.8579  writing 317 us
+told the late jump   route, inputs: creep, seed 0                                           IoU 0.8598  writing 315 us
+told the late jump   route, inputs: creep and astigmatism, seed 0                           IoU 0.8600  writing 315 us
+told the late jump   adaptive route, seed 0                                                 IoU 0.8600  writing 316 us
+told the late jump   route, inputs: steady drift, no astigmatism (as in the M6 test), seed 1 IoU 0.8577  writing 317 us
+told the late jump   route, inputs: creep, seed 1                                           IoU 0.8598  writing 315 us
+told the late jump   route, inputs: creep and astigmatism, seed 1                           IoU 0.8602  writing 315 us
+told the late jump   adaptive route, seed 1                                                 IoU 0.8602  writing 316 us
+told the late jump   route, inputs: steady drift, no astigmatism (as in the M6 test), seed 2 IoU 0.8578  writing 316 us
+told the late jump   route, inputs: creep, seed 2                                           IoU 0.8601  writing 315 us
+told the late jump   route, inputs: creep and astigmatism, seed 2                           IoU 0.8603  writing 315 us
+told the late jump   adaptive route, seed 2                                                 IoU 0.8604  writing 316 us

@@ -1,0 +1,73 @@
+== 12:28 tg091
+2.15.0+cu132 NVIDIA A100-SXM4-40GB
+== unit tests
+34 passed, 1 warning in 91.98s (0:01:31)
+== 12:30 prepare
+jump         marks solved for every layout (first phase)    each mark on its own: drift error 0.191 px; no mark 0.546 px
+jump         marks one template per session                 each mark on its own: drift error 0.193 px; no mark 0.546 px
+walk         marks solved for every layout (first phase)    each mark on its own: drift error 0.199 px; no mark 0.667 px
+walk         marks one template per session                 each mark on its own: drift error 0.199 px; no mark 0.667 px
+independent  marks solved for every layout (first phase)    each mark on its own: drift error 0.183 px; no mark 0.502 px
+independent  marks one template per session                 each mark on its own: drift error 0.185 px; no mark 0.502 px
+== 12:33 score
+jump         no mark                                                            route        drift error 0.546 px  IoU 0.7669  with the mark counted as an error 0.7539
+jump         no mark                                                            full method  drift error 0.546 px  IoU 0.7686  with the mark counted as an error 0.7556
+jump         told where the sample is                                           route        drift error 0.000 px  IoU 0.8606  with the mark counted as an error 0.8446
+jump         told where the sample is                                           full method  drift error 0.000 px  IoU 0.8632  with the mark counted as an error 0.8470
+jump         solved for every layout (first phase), each mark on its own        route        drift error 0.191 px  IoU 0.8462  with the mark counted as an error 0.8305
+jump         solved for every layout (first phase), each mark on its own        full method  drift error 0.191 px  IoU 0.8481  with the mark counted as an error 0.8323
+jump         solved for every layout (first phase), marks of the session together route        drift error 0.097 px  IoU 0.8575  with the mark counted as an error 0.8414
+jump         solved for every layout (first phase), marks of the session together full method  drift error 0.097 px  IoU 0.8594  with the mark counted as an error 0.8432
+jump         one template per session, each mark on its own                     route        drift error 0.193 px  IoU 0.8459  with the mark counted as an error 0.8303
+jump         one template per session, each mark on its own                     full method  drift error 0.193 px  IoU 0.8478  with the mark counted as an error 0.8321
+jump         one template per session, marks of the session together            route        drift error 0.101 px  IoU 0.8568  with the mark counted as an error 0.8409
+jump         one template per session, marks of the session together            full method  drift error 0.101 px  IoU 0.8590  with the mark counted as an error 0.8430
+walk         no mark                                                            route        drift error 0.667 px  IoU 0.7440  with the mark counted as an error 0.7317
+walk         no mark                                                            full method  drift error 0.667 px  IoU 0.7453  with the mark counted as an error 0.7330
+walk         told where the sample is                                           route        drift error 0.000 px  IoU 0.8606  with the mark counted as an error 0.8445
+walk         told where the sample is                                           full method  drift error 0.000 px  IoU 0.8631  with the mark counted as an error 0.8469
+walk         solved for every layout (first phase), each mark on its own        route        drift error 0.199 px  IoU 0.8450  with the mark counted as an error 0.8294
+walk         solved for every layout (first phase), each mark on its own        full method  drift error 0.199 px  IoU 0.8470  with the mark counted as an error 0.8313
+walk         solved for every layout (first phase), marks of the session together route        drift error 0.144 px  IoU 0.8518  with the mark counted as an error 0.8360
+walk         solved for every layout (first phase), marks of the session together full method  drift error 0.144 px  IoU 0.8541  with the mark counted as an error 0.8382
+walk         one template per session, each mark on its own                     route        drift error 0.199 px  IoU 0.8458  with the mark counted as an error 0.8302
+walk         one template per session, each mark on its own                     full method  drift error 0.199 px  IoU 0.8478  with the mark counted as an error 0.8322
+walk         one template per session, marks of the session together            route        drift error 0.143 px  IoU 0.8522  with the mark counted as an error 0.8364
+walk         one template per session, marks of the session together            full method  drift error 0.143 px  IoU 0.8543  with the mark counted as an error 0.8384
+independent  no mark                                                            route        drift error 0.502 px  IoU 0.7780  with the mark counted as an error 0.7647
+independent  no mark                                                            full method  drift error 0.502 px  IoU 0.7789  with the mark counted as an error 0.7655
+independent  told where the sample is                                           route        drift error 0.000 px  IoU 0.8607  with the mark counted as an error 0.8445
+independent  told where the sample is                                           full method  drift error 0.000 px  IoU 0.8629  with the mark counted as an error 0.8466
+independent  solved for every layout (first phase), each mark on its own        route        drift error 0.183 px  IoU 0.8472  with the mark counted as an error 0.8316
+independent  solved for every layout (first phase), each mark on its own        full method  drift error 0.183 px  IoU 0.8492  with the mark counted as an error 0.8336
+independent  solved for every layout (first phase), marks of the session together route        drift error 0.181 px  IoU 0.8476  with the mark counted as an error 0.8320
+independent  solved for every layout (first phase), marks of the session together full method  drift error 0.181 px  IoU 0.8496  with the mark counted as an error 0.8340
+independent  one template per session, each mark on its own                     route        drift error 0.185 px  IoU 0.8476  with the mark counted as an error 0.8318
+independent  one template per session, each mark on its own                     full method  drift error 0.185 px  IoU 0.8495  with the mark counted as an error 0.8336
+independent  one template per session, marks of the session together            route        drift error 0.183 px  IoU 0.8480  with the mark counted as an error 0.8323
+independent  one template per session, marks of the session together            full method  drift error 0.183 px  IoU 0.8500  with the mark counted as an error 0.8341
+== 13:14 job end
+=== JOB_STATISTICS ===
+= Job-ID             : 1918172 on tinygpu
+= Job-Name           : u2score
+= Job-Command        : /home/hpc/iwcm/<user>/roboebl_jobs/u2score_job.sh
+= Initial workdir    : /home/hpc/iwcm/<user>
+= Queue/Partition    : a100
+= Slurm account      : iwcm with QOS=normal
+= Requested resources:  for 02:00:00
+= Elapsed runtime    : 00:45:39
+= Total RAM usage    : 3.5 GiB of requested  GiB (%)   
+= Node list          : tg091
+= Subm/Elig/Start/End: 2026-12-17T12:28:13 / 2026-12-17T12:28:13 / 2026-12-17T12:28:44 / 2026-12-17T13:14:23
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           542.4G  1000.0G  1500.0G        N/A     333K   5,000K   7,500K        N/A    
+    /home/hpc              14.8G   104.9G   209.7G        N/A  49,837      300K     400K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA A100-SXM4-40GB, 00000000:C1:00.0, 224460, 0 %, 0 %, 416 MiB, 32949 ms
+NVIDIA A100-SXM4-40GB, 00000000:C1:00.0, 224730, 31 %, 1 %, 2422 MiB, 197303 ms
+NVIDIA A100-SXM4-40GB, 00000000:C1:00.0, 225052, 41 %, 11 %, 1546 MiB, 2424895 ms

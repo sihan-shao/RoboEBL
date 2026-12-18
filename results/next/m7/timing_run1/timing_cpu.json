@@ -1,0 +1,1 @@
+{"condition": "cpu, one thread, one layout", "host": "tg095", "cpu": "AMD EPYC 7662 64-Core Processor", "pinned_to": [72], "gpu": null, "load_average_after": ["5.72", "5.87", "7.13"]}
